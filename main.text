@@ -1,0 +1,1754 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[greek,english]{babel}
+\usepackage{alphabeta}
+\usepackage[pdftex]{graphicx}
+\usepackage[top=1in,bottom=1in,left=1in,right=1in]{geometry}
+\usepackage{amsfonts}
+\usepackage{blindtext}
+\usepackage{mathtools}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage{cancel}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fancyhdr}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Atmospheric Chemistry - Chemical Kinetics},
+    pdfpagemode=FullScreen
+}
+\urlstyle{same}
+
+% Footer settings
+%\pagestyle{fancy}
+%\fancyhf{}
+%\fancyfoot[L]{Πετρίδης Κ.}
+%\fancyfoot[C]{costpetrides@phys.uoa.gr}
+%\fancyfoot[R]{Σελίδα \thepage}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\begin{center}
+    \large
+    \textbf{Θεωρίες Χημικής Κινητικής -- Ατμοσφαιρική Χημεία}
+\end{center}
+\hrule
+
+\setcounter{page}{1}
+
+\tableofcontents
+\newpage
+
+
+
+\newpage
+\section{Θεωρίες Χημικής Κινητικής}
+
+\noindent
+Στόχος των θεωριών χημικής κινητικής είναι
+ο θεωρητικός προσδιορισμός της σταθεράς
+ρυθμού αντίδρασης $k$ και της εξάρτησής της
+από τη θερμοκρασία. Για τις αντιδράσεις δεύτερης τάξης εξετάζονται
+δύο βασικές θεωρίες:
+
+\begin{enumerate}
+    \item Θεωρία Συγκρούσεων (Collision Theory).
+    \item Θεωρία Μεταβατικής Κατάστασης
+    (Transition State Theory).
+\end{enumerate}
+
+
+
+
+
+
+
+\subsection{Θεωρία Συγκρούσεων (Collision Theory)}
+
+\noindent
+Έστω η στοιχειώδης διμοριακή χημική αντίδραση:
+
+\[
+A+B\xrightarrow{k}C+D.
+\]
+
+\noindent
+Στόχος της θεωρίας συγκρούσεων είναι ο θεωρητικός
+προσδιορισμός της σταθεράς ρυθμού αντίδρασης $k$
+και της εξάρτησής της από τη θερμοκρασία $T$.
+Όταν δύο μόρια αντιδρούν, πραγματοποιείται
+ανακατανομή των ηλεκτρονίων και μεταβολή
+της αρχικής δομής των μορίων. Για να πραγματοποιηθεί αυτή η αναδιάταξη,
+απαιτείται ενέργεια για την υπέρβαση
+του ενεργειακού φράγματος της αντίδρασης.
+
+\vspace{1em}
+\noindent
+Σύμφωνα με τη θεωρία συγκρούσεων, για να
+πραγματοποιηθεί μια χημική αντίδραση απαιτείται:
+
+\begin{itemize}
+    \item Σύγκρουση μεταξύ των μορίων
+    των αντιδρώντων.
+
+    \item Επαρκής ενέργεια για την υπέρβαση
+    του ενεργειακού φράγματος.
+
+    \item Κατάλληλος προσανατολισμός των μορίων.
+\end{itemize}
+
+
+% ==================================================
+\subsubsection*{Ενεργός Διατομή Σύγκρουσης}
+% ==================================================
+
+\noindent
+Θεωρούμε δύο μόρια $A$ και $B$ ως σκληρές
+σφαίρες ακτίνων $r_A$ και $r_B$, αντίστοιχα,
+τα οποία κινούνται με ταχύτητες
+$\vec{v}_A$ και $\vec{v}_B$. Στην προσέγγιση των σκληρών σφαιρών
+(Hard Sphere Approximation), θεωρούμε ότι
+τα μόρια δεν αλληλεπιδρούν μεταξύ τους
+μέχρι να έρθουν σε επαφή.
+Κατά τη στιγμή της σύγκρουσης, η απόσταση
+μεταξύ των κέντρων των δύο μορίων είναι:
+
+\[
+d=r_A+r_B
+\]
+
+\begin{center}
+\begin{tikzpicture}[scale=1.5,>=Stealth]
+
+\filldraw[fill=blue!15,draw=blue!70!black,thick]
+(0,0) circle (0.65);
+
+\filldraw[fill=red!15,draw=red!70!black,thick]
+(1.50,0) circle (0.85);
+
+\fill (0,0) circle (1.3pt);
+\fill (1.50,0) circle (1.3pt);
+
+\node at (0,-0.25) {$A$};
+\node at (1.50,-0.25) {$B$};
+
+\draw[->,thick] (0,0) -- (0,0.65)
+node[midway,left] {$r_A$};
+
+\draw[->,thick] (1.50,0) -- (1.50,0.85)
+node[midway,right] {$r_B$};
+
+\fill (0.65,0) circle (1.2pt);
+
+\draw[dashed] (0,0) -- (0,-1.15);
+\draw[dashed] (1.50,0) -- (1.50,-1.15);
+
+\draw[<->,thick]
+(0,-1.05) -- (1.50,-1.05)
+node[midway,below] {$d=r_A+r_B$};
+
+\draw[->,thick,blue!70!black]
+(-1.5,0) -- (-0.8,0)
+node[midway,above] {$\vec{v}_A$};
+
+\draw[->,thick,red!70!black]
+(3.2,0) -- (2.5,0)
+node[midway,above] {$\vec{v}_B$};
+
+\end{tikzpicture}
+
+\small
+Σχήμα: Σύγκρουση δύο μορίων στην προσέγγιση
+των σκληρών σφαιρών.
+\end{center}
+
+\noindent
+Έστω ότι το μόριο $B$ θεωρείται ακίνητο
+στο σύστημα αναφοράς του. Τότε, το μόριο
+$A$ κινείται ως προς το $B$ με σχετική
+ταχύτητα:
+
+\[
+\vec{v}=\vec{v}_A-\vec{v}_B
+\]
+
+\vspace{1em}
+\noindent
+Για να πραγματοποιηθεί σύγκρουση, η τροχιά
+του κέντρου του μορίου $A$ πρέπει να διέρχεται
+σε απόσταση μικρότερη ή ίση με $d$ από
+το κέντρο του μορίου $B$, εάν προεκτείνουμε
+την αρχική ευθύγραμμη τροχιά του.
+Επομένως, το μόριο $B$ προσφέρει στο
+μόριο $A$ μια ενεργό διατομή σύγκρουσης
+(Collision Cross Section):
+
+\[
+S=\pi d^2=\pi(r_A+r_B)^2
+\qquad
+[S]=\mathrm{cm^2}.
+\]
+
+\begin{center}
+\begin{tikzpicture}[scale=1.2,>=Stealth]
+
+\filldraw[
+fill=blue!8,
+draw=blue!70!black,
+thick,
+dashed
+]
+(0,0) circle (1.3);
+
+\filldraw[
+fill=red!20,
+draw=red!70!black,
+thick
+]
+(0,0) circle (0.8);
+
+\fill (0,0) circle (1.4pt);
+
+\node at (0,-0.3) {$B$};
+
+\filldraw[
+fill=blue!20,
+draw=blue!70!black,
+thick
+]
+(-3,0.7) circle (0.5);
+
+\node[above] at (-3,1.25) {$A$};
+
+\draw[->,thick,blue!70!black]
+(-2.45,0.7) -- (-1.1,0.7)
+node[midway,above] {$\vec{v}$};
+
+\draw[dashed]
+(-4,0) -- (3,0);
+
+\draw[->,thick]
+(0,0) -- (0,-1.3)
+node[midway,right] {$d$};
+
+\draw[->,thick,gray]
+(-3.8,2) -- (3,2);
+
+\node[above,gray] at (0,2)
+{Χωρίς σύγκρουση};
+
+\node[blue!70!black] at (2.5,-0.8)
+{$S=\pi d^2$};
+
+\end{tikzpicture}
+
+\small
+Σχήμα: Γεωμετρική απεικόνιση της ενεργού
+διατομής σύγκρουσης.
+\end{center}
+
+\noindent
+Η ενεργός διατομή $S$ αποτελεί ένα γεωμετρικό
+μέτρο της δυνατότητας σύγκρουσης μεταξύ
+των μορίων $A$ και $B$.
+
+
+% ==================================================
+\subsubsection*{Συχνότητα Συγκρούσεων}
+% ==================================================
+
+\noindent
+Έστω ένα μόριο $A$ το οποίο κινείται
+με σχετική ταχύτητα $v$ μέσα σε ένα
+σύνολο μορίων $B$, αριθμητικής
+συγκέντρωσης $n_B$.
+Ορίζουμε  $n_A$ και $n_B$ τον  αριθμό μορίων
+των αντίστοιχων χημικών ενώσεων ανά
+μονάδα όγκου:
+
+\[
+n_A=[A],
+\qquad
+n_B=[B],
+\qquad 
+[n_A]=[n_B]
+=\mathrm{molecules\,cm^{-3}}.
+\]
+
+
+\vspace{1em}
+\noindent
+Σε χρονικό διάστημα $dt$, το μόριο $A$
+διανύει απόσταση:
+
+\[
+dl=v\,dt.
+\]
+
+\vspace{1em}
+\noindent
+Κατά την κίνησή του, το μόριο $A$ σαρώνει
+έναν κυλινδρικό όγκο με:
+
+\begin{itemize}
+    \item Ακτίνα $d=r_A+r_B$.
+
+    \item Εμβαδόν βάσης $S=\pi d^2$.
+
+    \item Μήκος $dl=v\,dt$.
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.2,>=Stealth]
+
+% Cylinder
+\fill[blue!8]
+(0,0.9) rectangle (5.5,-0.9);
+
+\fill[blue!8]
+(5.5,0) ellipse (0.35 and 0.9);
+
+\draw[dashed,blue!70!black]
+(0,0) ellipse (0.35 and 0.9);
+
+\draw[thick,blue!70!black]
+(5.5,0) ellipse (0.35 and 0.9);
+
+\draw[thick,blue!70!black]
+(0,0.9) -- (5.5,0.9);
+
+\draw[thick,blue!70!black]
+(0,-0.9) -- (5.5,-0.9);
+
+\draw[dashed,gray]
+(-0.5,0) -- (6.2,0);
+
+% Molecule A
+\filldraw[
+fill=blue!30,
+draw=blue!70!black,
+thick
+]
+(0,0) circle (0.23);
+
+\node[below left] at (0,-0.25) {$A$};
+
+% Molecules B inside the cylinder
+\foreach \x/\y in {
+0.8/0.55,
+1.5/-0.35,
+2.2/0.3,
+3.0/-0.4,
+3.7/0.5,
+4.5/-0.2,
+5.0/0.35}
+{
+    \filldraw[
+    fill=red!30,
+    draw=red!70!black
+    ]
+    (\x,\y) circle (0.12);
+}
+
+% Molecules B outside the cylinder
+\foreach \x/\y in {
+0.8/1.35,
+2.1/1.4,
+4.6/1.4,
+1.4/-1.4,
+3.2/-1.3,
+5.1/-1.4}
+{
+    \filldraw[
+    fill=gray!20,
+    draw=gray
+    ]
+    (\x,\y) circle (0.12);
+}
+
+\draw[->,very thick,blue!70!black]
+(0.35,0) -- (1.35,0)
+node[midway,above] {$\vec{v}$};
+
+\draw[<->,thick]
+(5.5,0) -- (5.5,0.9)
+node[midway,right] {$d$};
+
+\draw[dashed]
+(0,-0.9) -- (0,-1.95);
+
+\draw[dashed]
+(5.5,-0.9) -- (5.5,-1.95);
+
+\draw[<->,thick]
+(0,-1.8) -- (5.5,-1.8)
+node[midway,below] {$dl=v\,dt$};
+
+\node[above] at (2.75,1.65)
+{$dV=\pi d^2v\,dt$};
+
+\node[above] at (5.5,0.95)
+{$S=\pi d^2$};
+
+\end{tikzpicture}
+
+\small
+Σχήμα: Κυλινδρικός όγκος που σαρώνει
+ένα κινούμενο μόριο $A$.
+\end{center}
+
+\noindent
+Ο όγκος που σαρώνει το μόριο $A$
+σε χρονικό διάστημα $dt$ είναι:
+
+\[
+dV=S\,dl.
+\]
+
+\noindent
+Αντικαθιστώντας:
+
+\[
+dV=\pi d^2v\,dt.
+\]
+
+\vspace{1em}
+\noindent
+Επομένως, ο όγκος που σαρώνει ένα
+μόριο $A$ ανά μονάδα χρόνου είναι:
+
+\[
+\frac{dV}{dt}=\pi d^2v
+\qquad
+\left[\frac{dV}{dt}\right]
+=\mathrm{cm^3\,s^{-1}}.
+\]
+
+\vspace{1em}
+\noindent
+O ρυθμός  συγκρούσεων ενός μορίου $A$
+με μόρια $B$ 
+
+\[
+dN=n_BdV \qquad \Longrightarrow  \qquad
+dN=n_B\pi d^2v\,dt.
+\]
+
+\[
+\frac{dN}{dt}=\pi d^2vn_B
+\qquad [\mathrm{s^{-1}}]
+\]
+
+
+\vspace{1em}
+\noindent
+Εάν η αριθμητική συγκέντρωση των μορίων
+$A$ είναι $n_A$, τότε ο συνολικός αριθμός
+συγκρούσεων μεταξύ των διαφορετικών
+χημικών ειδών $A$ και $B$ ανά μονάδα
+όγκου και χρόνου είναι:
+
+\[
+Z_{AB}=n_A\frac{dN}{dt}.
+\]
+
+\noindent
+Επομένως:
+
+\[
+Z_{AB}=n_An_B\pi d^2v
+\qquad
+[Z_{AB}]=\mathrm{cm^{-3}\,s^{-1}}.
+\]
+
+
+\vspace{1em}
+\noindent
+Το μέγεθος $Z_{AB}$ εκφράζει τον συνολικό
+αριθμό συγκρούσεων μεταξύ των μορίων
+$A$ και $B$ ανά μονάδα όγκου και χρόνου,
+ανεξάρτητα από το αν αυτές οδηγούν
+σε χημική αντίδραση.
+
+
+% ==================================================
+\subsubsection*{Μέση Σχετική Ταχύτητα}
+% ==================================================
+
+\noindent
+Τα μόρια ενός αερίου σε θερμική ισορροπία
+ακολουθούν την κατανομή Maxwell--Boltzmann
+ως προς τις ταχύτητές τους. Η μέση τιμή του μέτρου της ταχύτητας
+των μορίων $A$ δίνεται από τη σχέση:
+
+\[
+\overline{v}_A=
+\left(
+\frac{8k_BT}{\pi m_A}
+\right)^{1/2}
+\]
+
+\noindent
+όπου:
+
+\begin{itemize}
+    \item $m_A$: μάζα του 
+    μορίου $A$.
+
+    \item $T$: απόλυτη θερμοκρασία
+    ($\mathrm{K}$).
+
+    \item $k_B=1.380649\times10^{-23}\
+\mathrm{J\,K^{-1}}.$: σταθερά Boltzmann.
+\end{itemize}
+
+\vspace{1em}
+\noindent
+Για τη μελέτη των συγκρούσεων μεταξύ
+των δύο μορίων ενδιαφερόμαστε για τη
+σχετική κίνησή τους.
+Ορίζουμε την ανηγμένη μάζα
+(Reduced Mass) των δύο μορίων:
+
+\[
+\mu=\frac{m_Am_B}{m_A+m_B}
+\]
+
+\vspace{1em}
+\noindent
+Η μέση τιμή του μέτρου της σχετικής
+ταχύτητας των δύο μορίων είναι:
+
+\[
+\overline{v}=
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2}
+\]
+
+\vspace{1em}
+\noindent
+Αντικαθιστώντας,  προκύπτει ο συνολικός αριθμός συγκρούσεων
+ανά μονάδα όγκου και χρόνου:
+
+\[
+Z_{AB}=
+n_An_B\pi d^2
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2}
+\]
+
+
+\vspace{1em}
+% ==================================================
+\subsubsection*{Ρυθμός Χημικής Αντίδρασης R}
+% ==================================================
+
+\noindent
+Έστω η χημική αντίδραση:
+
+\[
+A+B\xrightarrow{k}C+D.
+\]
+
+\noindent
+Ο ρυθμός της αντίδρασης είναι:
+
+\[
+R_{AB}=
+-\frac{dn_A}{dt}
+=-\frac{dn_B}{dt} \qquad \longleftrightarrow  \qquad R_{AB}=
+-\frac{d[A]}{dt}
+=-\frac{d[B]}{dt}  
+\]
+
+
+\[
+R_{AB}=k \cdot n_{A}  \cdot n_{B} \qquad \longleftrightarrow  \qquad R_{AB}=
+k[A][B] 
+\]
+
+
+\newpage
+
+\noindent
+Εάν κάθε σύγκρουση μεταξύ των μορίων
+$A$ και $B$ οδηγούσε σε χημική αντίδραση,
+τότε ο ρυθμός της αντίδρασης θα ήταν ίσος
+με τον συνολικό αριθμό συγκρούσεων ανά
+μονάδα όγκου και χρόνου:
+
+\[
+R_{AB}=Z_{AB}.
+\]
+
+\noindent
+Επομένως:
+
+\[
+R_{AB}
+=
+-\frac{dn_A}{dt}
+=
+-\frac{dn_B}{dt}
+=
+\pi d^2
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2}
+n_An_B
+\]
+
+
+\vspace{1em}
+\noindent
+Ωστόσο, στην πραγματικότητα δεν οδηγούν
+όλες οι συγκρούσεις σε χημική αντίδραση,
+λόγω του προσανατολισμού των μορίων
+και της ενέργειας που διαθέτουν κατά
+τη σύγκρουση.
+
+\vspace{1em}
+\noindent
+Για να πραγματοποιηθεί η αντίδραση,
+απαιτείται επαρκής κινητική ενέργεια
+για την υπέρβαση του ενεργειακού
+φράγματος $E$.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.05,>=Stealth]
+
+\draw[->,thick]
+(0,0) -- (9,0)
+node[below left]
+{Συντεταγμένη αντίδρασης};
+
+\draw[->,thick]
+(0,0) -- (0,5)
+node[above right]{Ενέργεια};
+
+\draw[blue!75!black,very thick]
+(0.6,1.6)
+.. controls (2.1,1.6) and (2.7,4.2) ..
+(4.2,4.2)
+.. controls (5.6,4.2) and (6.1,0.9) ..
+(8.3,0.9);
+
+\draw[dashed,gray]
+(0.6,1.6) -- (4.2,1.6);
+
+\draw[dashed,gray]
+(0.6,4.2) -- (4.2,4.2);
+
+\draw[<->,thick,red!75!black]
+(4.2,1.6) -- (4.2,4.2)
+node[midway,right] {$E$};
+
+\node[above] at (1.1,1.6)
+{$A+B$};
+
+\node[above] at (7.7,0.9)
+{$C+D$};
+
+\node[above] at (4.2,4.3)
+{Ενεργειακό φράγμα};
+
+\end{tikzpicture}
+
+\small
+Σχήμα: Ενεργειακό φράγμα χημικής
+αντίδρασης.
+\end{center}
+
+\vspace{1em}
+\noindent
+Στην απλή θεωρία συγκρούσεων που
+εξετάζουμε, το κλάσμα των συγκρούσεων
+που διαθέτουν την απαιτούμενη ενέργεια (πιθανότητα)
+περιγράφεται από τον εκθετικό παράγοντα Boltzmann:
+
+\[
+\exp\left(-\frac{E}{RT}\right)
+\]
+
+\noindent
+όπου:
+
+\begin{itemize}
+    \item $E$: ενέργεια ενεργοποίησης
+    ($\mathrm{J\,mol^{-1}}$).
+
+    \item $R$: παγκόσμια σταθερά
+    των αερίων
+    ($\mathrm{J\,mol^{-1}\,K^{-1}}$).
+
+    \item $T$: απόλυτη θερμοκρασία
+    ($\mathrm{K}$).
+\end{itemize}
+
+\noindent
+Η παγκόσμια σταθερά των αερίων
+συνδέεται με τη σταθερά Boltzmann
+μέσω της σχέσης:
+
+\[
+R=N_Ak_B,
+\]
+
+\noindent
+όπου $N_A$ είναι η σταθερά Avogadro.
+
+\[
+N_A=6.02214076\times10^{23}\
+\mathrm{mol^{-1}},
+\]
+
+\[
+R=8.31447\
+\mathrm{J\,mol^{-1}\,K^{-1}}.
+\]
+
+\vspace{1em}
+\noindent
+Επομένως, στην απλή θεωρία συγκρούσεων,
+ο πραγματικός ρυθμός της αντίδρασης
+προσεγγίζεται από τη σχέση:
+
+\[
+R_{AB}=
+Z_{AB}
+\exp\left(-\frac{E}{RT}\right).
+\]
+
+\noindent
+Αντικαθιστώντας το $Z_{AB}$:
+
+\[
+R_{AB}= n_An_B \cdot
+\pi d^2
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2}
+\exp\left(-\frac{E}{RT}\right)
+\]
+
+
+\vspace{2em}
+% ==================================================
+\subsubsection*{Σταθερά Ρυθμού Αντίδρασης}
+% ==================================================
+
+\noindent
+Ο νόμος ταχύτητας μιας στοιχειώδους
+διμοριακής αντίδρασης δεύτερης τάξης είναι:
+
+\vspace{1em}
+
+\[
+R_{AB}=kn_An_B=k[A][B]
+\qquad [k]=
+\mathrm{cm^3\,molecule^{-1}\,s^{-1}}.
+\]
+
+\vspace{1em}
+\noindent
+Συνεπώς, ισχύει:
+
+\[
+kn_An_B=
+\pi d^2
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2}
+\exp\left(-\frac{E}{RT}\right)
+n_An_B.
+\]
+
+
+\vspace{1em}
+
+\[
+k=
+\underbrace{
+\pi d^2
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2}
+}_{A}
+\underbrace{
+\exp\left(-\frac{E}{RT}\right)
+}_{\text{Ενεργειακός παράγοντας }} 
+\]
+
+
+
+\noindent
+Ο παράγοντας:
+
+\[
+A=
+\pi d^2
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2} \qquad [A]=
+\mathrm{cm^3\,molecule^{-1}\,s^{-1}}.
+\]
+
+
+\newpage
+
+\noindent
+Επομένως, η σταθερά ρυθμού αντίδρασης
+γράφεται στη μορφή της εξίσωσης Arrhenius:
+
+\[
+k=A\exp\left(-\frac{E}{RT}\right)
+\]
+
+\noindent
+Στη θεωρία συγκρούσεων, για σταθερή
+ενεργό διατομή και ανηγμένη μάζα,
+ο προεκθετικός παράγοντας εξαρτάται
+από τη θερμοκρασία ως:
+
+\[
+A\propto\sqrt{T}.
+\]
+
+\noindent
+Για μικρό εύρος θερμοκρασιών μπορεί
+προσεγγιστικά να θεωρηθεί σταθερός.
+
+
+
+
+
+% ==================================================
+\subsubsection*{Κλάσμα Αποτελεσματικών Συγκρούσεων}
+% ==================================================
+
+\noindent
+Ο συνολικός αριθμός συγκρούσεων
+μεταξύ των μορίων $A$ και $B$
+ανά μονάδα όγκου και χρόνου είναι:
+
+\[
+Z_{AB}
+=
+\pi d^2
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2}
+n_An_B.
+\]
+
+\vspace{1em}
+\noindent
+Χρησιμοποιώντας τον προεκθετικό
+παράγοντα $A$, προκύπτει:
+
+\[
+Z_{AB}=An_An_B.
+\]
+
+\vspace{1em}
+\noindent
+Ο αριθμός των συγκρούσεων που
+καταλήγουν σε χημική αντίδραση
+ανά μονάδα όγκου και χρόνου είναι:
+
+\[
+R_{AB}=kn_An_B.
+\]
+
+\vspace{1em}
+\noindent
+Επομένως, το κλάσμα των συγκρούσεων
+που καταλήγουν σε χημική αντίδραση
+είναι:
+
+\[
+f=\frac{\text{Ρυθμός αντίδρασης}}{\text{Ρυθμός συγκρούσεων}}=\frac{R_{AB}}{Z_{AB}}
+\]
+
+\vspace{1em}
+\[
+f=
+\frac{kn_An_B}{An_An_B} =\frac{k}{A}
+\]
+
+
+\vspace{1em}
+\noindent
+Στην απλή θεωρητική έκφραση της
+θεωρίας συγκρούσεων:
+
+\[
+f=\frac{k}{A}
+=
+\exp\left(-\frac{E}{RT}\right).
+\]
+
+\vspace{1em}
+\noindent
+Όταν το $k$ έχει προσδιοριστεί
+πειραματικά, ο λόγος $k/A$ επιτρέπει
+την εκτίμηση του κλάσματος των
+αποτελεσματικών συγκρούσεων στο
+πλαίσιο της προσέγγισης των
+σκληρών σφαιρών.
+
+
+% ==================================================
+\subsubsection*{Περιορισμοί της Θεωρίας Συγκρούσεων}
+% ==================================================
+
+\noindent
+Η θεωρία συγκρούσεων παρέχει μια
+φυσική περιγραφή των διμοριακών
+χημικών αντιδράσεων δεύτερης τάξης.
+Ωστόσο, παρουσιάζει τους ακόλουθους
+περιορισμούς:
+
+\begin{itemize}
+
+    \item Τα μόρια θεωρούνται σκληρές
+    σφαίρες, χωρίς να λαμβάνεται
+    υπόψη η πραγματική δομή τους.
+
+    \item Θεωρείται ότι η χημική
+    αντίδραση πραγματοποιείται
+    ακαριαία κατά τη σύγκρουση,
+    ενώ στην πραγματικότητα απαιτείται
+    ένα ορισμένο χρονικό διάστημα.
+
+    \item Δεν λαμβάνεται υπόψη η δομή
+    του συμπλόκου που σχηματίζεται
+    κατά την πραγματοποίηση της
+    αντίδρασης.
+
+    \item Δεν περιγράφεται επαρκώς
+    η επίδραση του προσανατολισμού
+    των μορίων.
+
+    \item Δεν περιγράφονται επαρκώς
+    οι αντιδράσεις στις οποίες η
+    σταθερά ρυθμού αντίδρασης
+    μειώνεται με την αύξηση της
+    θερμοκρασίας.
+
+    \item Δεν λαμβάνονται υπόψη οι
+    αλληλεπιδράσεις μεταξύ των
+    μορίων σε αποστάσεις μεγαλύτερες
+    από το άθροισμα των ακτίνων
+    των σκληρών σφαιρών.
+
+\end{itemize}
+
+\noindent
+
+
+
+% ==================================================
+% Παράδειγμα 1 -- Διαφάνειες 22-23
+% ==================================================
+
+\vspace{1em}
+
+\begin{tcolorbox}[
+colback=gray!5,
+colframe=black!60,
+boxrule=0.5pt,
+arc=2mm,
+breakable
+]
+
+\noindent
+\textbf{\small Παράδειγμα:}
+Έστω η ατμοσφαιρική χημική αντίδραση:
+
+\[
+\mathrm{OH}+\mathrm{HO_2}
+\longrightarrow
+\mathrm{H_2O}+\mathrm{O_2}.
+\]
+
+\noindent
+Η σταθερά ρυθμού της αντίδρασης
+έχει προσδιοριστεί πειραματικά:
+
+\[
+k(T)=4.8\times10^{-11}
+\exp\left(\frac{250}{T}\right)
+\mathrm{cm^3\,molecule^{-1}\,s^{-1}}.
+\]
+
+\noindent
+Δίνονται:
+
+\[
+T=300\ \mathrm{K},
+\]
+
+\[
+k_B=1.381\times10^{-23}\
+\mathrm{J\,K^{-1}},
+\]
+
+\[
+r_{\mathrm{OH}}
+=
+r_{\mathrm{HO_2}}
+=
+2\times10^{-8}\ \mathrm{cm},
+\]
+
+\[
+M_{\mathrm{OH}}
+=17\ \mathrm{g\,mol^{-1}},
+\qquad
+M_{\mathrm{HO_2}}
+=33\ \mathrm{g\,mol^{-1}},
+\]
+
+\[
+N_A=6.022\times10^{23}\
+\mathrm{mol^{-1}}.
+\]
+
+\noindent
+Να υπολογιστεί το κλάσμα και το
+ποσοστό των συγκρούσεων που
+καταλήγουν σε χημική αντίδραση
+στους $300\ \mathrm{K}$.
+
+\vspace{0.5em}
+
+\noindent
+\textbf{Λύση:}
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small Υπολογισμός της σταθεράς
+ρυθμού αντίδρασης $k$}
+
+\[
+k(300)=
+4.8\times10^{-11}
+\exp\left(\frac{250}{300}\right)\simeq1.1\times10^{-10}\
+\mathrm{cm^3\,molecule^{-1}\,s^{-1}}
+\]
+
+
+
+\vspace{0.5em}
+\noindent
+\textbf{\small Υπολογισμός της ενεργού
+διατομής $S$}
+
+\[
+d=r_{\mathrm{OH}}+r_{\mathrm{HO_2}}=2\times10^{-8}+2\times10^{-8}=4\times10^{-10}\ \mathrm{m}
+\]
+
+\[
+d=2\times10^{-8}+2\times10^{-8}=4\times10^{-8}\ \mathrm{cm}
+\]
+
+
+\noindent
+Η ενεργός διατομή είναι:
+
+\[
+S=\pi d^2=\pi(4\times10^{-8})^2=5.03\times10^{-15}\ \mathrm{cm^2}
+\]
+
+
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small Υπολογισμός της ανηγμένης
+μάζας $\mu$}
+
+\noindent
+Η μάζα κάθε μορίου υπολογίζεται
+από τη σχέση:
+
+\[
+m=\frac{M}{N_A}.
+\]
+
+\noindent
+Για τη ρίζα $\mathrm{OH}$:
+
+\[
+m_{\mathrm{OH}}
+=
+\frac{17\times10^{-3}}
+{6.022\times10^{23}}=2.82\times10^{-26}\ \mathrm{kg}.
+\]
+
+
+\noindent
+Για τη ρίζα $\mathrm{HO_2}$:
+
+\[
+m_{\mathrm{HO_2}}
+=
+\frac{33\times10^{-3}}
+{6.022\times10^{23}}=5.48\times10^{-26}\ \mathrm{kg}.
+\]
+
+
+
+\noindent
+Η ανηγμένη μάζα είναι:
+
+\[
+\mu=
+\frac{
+m_{\mathrm{OH}}m_{\mathrm{HO_2}}
+}{
+m_{\mathrm{OH}}+m_{\mathrm{HO_2}}
+}=
+\frac{
+(2.82\times10^{-26})
+(5.48\times10^{-26})
+}{
+2.82\times10^{-26}
++
+5.48\times10^{-26}
+}=1.86\times10^{-26}\
+\mathrm{kg}
+\]
+
+\vspace{0.5em}
+\noindent
+\textbf{Υπολογισμός του
+προεκθετικού παράγοντα $A$}
+
+\noindent
+Σύμφωνα με τη θεωρία συγκρούσεων:
+
+\[
+A=
+\pi d^2
+\left(
+\frac{8k_BT}{\pi\mu}
+\right)^{1/2}.
+\]
+
+
+
+\[
+A=
+(5.03\times10^{-19})
+\left(
+\frac{
+8(1.381\times10^{-23})(300)
+}{
+\pi(1.86\times10^{-26})
+}
+\right)^{1/2}
+\simeq 3.8\times10^{-16}\
+\mathrm{m^3\,molecule^{-1}\,s^{-1}}
+\]
+\[
+=3.8\times10^{-10}\
+\mathrm{cm^3\,molecule^{-1}\,s^{-1}}
+\]
+\newpage
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small Υπολογισμός του κλάσματος
+αποτελεσματικών συγκρούσεων}
+
+\noindent
+Ο συνολικός αριθμός συγκρούσεων
+ανά μονάδα όγκου και χρόνου είναι:
+
+\[
+Z_{\mathrm{OH,HO_2}}
+=
+A[\mathrm{OH}][\mathrm{HO_2}].
+\]
+
+\noindent
+Ο ρυθμός της χημικής αντίδρασης είναι:
+
+\[
+R_{\mathrm{OH,HO_2}}
+=
+k[\mathrm{OH}][\mathrm{HO_2}].
+\]
+
+\noindent
+Επομένως, το κλάσμα των συγκρούσεων
+που καταλήγουν σε αντίδραση είναι:
+
+\[
+f=
+\frac{R_{\mathrm{OH,HO_2}}}
+{Z_{\mathrm{OH,HO_2}}}=
+\frac{
+k[\mathrm{OH}][\mathrm{HO_2}]
+}{
+A[\mathrm{OH}][\mathrm{HO_2}]
+}
+=\frac{k}{A}=
+\frac{
+1.1\times10^{-10}
+}{
+3.8\times10^{-10}
+}\simeq0.29
+\]
+
+
+\begin{center}
+\begin{tikzpicture}[scale=1]
+
+\fill[blue!55] (0,0) rectangle (2.9,0.6);
+
+\fill[gray!25] (2.9,0) rectangle (10,0.6);
+
+\draw[black!60] (0,0) rectangle (10,0.6);
+
+\node at (1.45,0.3) {$29\%$};
+
+\node at (6.45,0.3) {$71\%$};
+
+\node[below,align=center] at (1.45,-0.1)
+{\small Αποτελεσματικές\\
+\small συγκρούσεις};
+
+\node[below,align=center] at (6.45,-0.1)
+{\small Μη αποτελεσματικές\\
+\small συγκρούσεις};
+
+\end{tikzpicture}
+\end{center}
+
+\noindent
+Επομένως, σύμφωνα με την προσέγγιση
+των σκληρών σφαιρών, εκτιμάται ότι
+περίπου το $29\%$ των συγκρούσεων
+μεταξύ των ριζών $\mathrm{OH}$ και
+$\mathrm{HO_2}$ καταλήγει σε
+χημική αντίδραση στους
+$300\ \mathrm{K}$.
+
+\end{tcolorbox}
+
+
+% ==================================================
+% Παράδειγμα 2 -- Διαφάνεια 24
+% ==================================================
+
+\vspace{1em}
+
+\begin{tcolorbox}[
+colback=gray!5,
+colframe=black!60,
+boxrule=0.5pt,
+arc=2mm,
+breakable
+]
+
+\noindent
+\textbf{\small Παράδειγμα:}
+Έστω η ατμοσφαιρική χημική αντίδραση:
+
+\[
+\mathrm{NO}+\mathrm{O_3}
+\xrightarrow{k}
+\mathrm{NO_2}+\mathrm{O_2}.
+\]
+
+\noindent
+Η σταθερά ρυθμού της αντίδρασης
+στους $298\ \mathrm{K}$ είναι:
+
+\[
+k=26.64\
+\mathrm{ppm^{-1}\,min^{-1}}.
+\]
+
+\noindent
+Δίνονται οι αναλογίες μείγματος
+του $\mathrm{NO}$ και του $\mathrm{O_3}$
+για μια αστική και μια υπαίθρια
+περιοχή χαμηλών συγκεντρώσεων
+$\mathrm{NO_x}$:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{c|c|c}
+\hline
+Ένωση & Αστική περιοχή & Υπαίθρια περιοχή\\
+\hline
+$\mathrm{NO}$
+& $50\ \mathrm{ppb}$
+& $0.1\ \mathrm{ppb}$\\
+$\mathrm{O_3}$
+& $100\ \mathrm{ppb}$
+& $100\ \mathrm{ppb}$\\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent
+Για τις συνθήκες της άσκησης ισχύει:
+
+\[
+1\ \mathrm{ppb}
+\simeq2.46\times10^{10}\
+\mathrm{molecules\,cm^{-3}}.
+\]
+
+\newpage
+\noindent 
+Να υπολογιστούν:
+
+\begin{enumerate}[label=\alph*)]
+
+    \item Η σταθερά ρυθμού αντίδρασης
+    $k$ σε
+    $\mathrm{cm^3\,molecule^{-1}\,s^{-1}}$.
+
+    \item Ο ρυθμός μεταβολής της
+    συγκέντρωσης του $\mathrm{NO}$
+    στην αστική περιοχή.
+
+    \item Ο ρυθμός μεταβολής της
+    συγκέντρωσης του $\mathrm{NO}$
+    στην υπαίθρια περιοχή.
+
+\end{enumerate}
+
+\vspace{0.5em}
+
+\noindent
+\textbf{Λύση:}
+
+\vspace{0.5em}
+
+\noindent
+\textbf{α) Μετατροπή των μονάδων
+της σταθεράς $k$}
+
+\noindent
+Γνωρίζουμε ότι:
+
+\[
+1\ \mathrm{ppm}
+=10^3\ \mathrm{ppb}.
+\]
+
+\noindent
+Επομένως:
+
+\[
+1\ \mathrm{ppm}
+\simeq
+10^3(2.46\times10^{10})
+\mathrm{molecules\,cm^{-3}}.
+\]
+
+\[
+1\ \mathrm{ppm}
+\simeq2.46\times10^{13}\
+\mathrm{molecules\,cm^{-3}}.
+\]
+
+\noindent
+Επίσης:
+
+\[
+1\ \mathrm{min}=60\ \mathrm{s}.
+\]
+
+\noindent
+Επειδή:
+
+\[
+k=26.64\
+\mathrm{ppm^{-1}\,min^{-1}},
+\]
+
+\noindent
+η μετατροπή των μονάδων δίνει:
+
+\[
+k=
+\frac{26.64}{
+(2.46\times10^{13})(60)
+}\simeq1.80\times10^{-14}\
+\mathrm{cm^3\,molecule^{-1}\,s^{-1}}
+\]
+
+
+\vspace{0.5em}
+
+\noindent
+\textbf{β) Αστική περιοχή}
+
+\noindent
+Ο ρυθμός της αντίδρασης είναι:
+
+\[
+R_{\mathrm{NO,O_3}}
+=
+k[\mathrm{NO}][\mathrm{O_3}].
+\]
+
+\noindent
+Επειδή το $\mathrm{NO}$ καταναλώνεται
+κατά την πραγματοποίηση της αντίδρασης:
+
+\[
+\frac{d[\mathrm{NO}]}{dt}
+=
+-k[\mathrm{NO}][\mathrm{O_3}]
+\]
+
+\noindent
+Για την αστική περιοχή ισχύει:
+
+\[
+[\mathrm{NO}]
+=
+50(2.46\times10^{10}).
+\]
+
+\[
+[\mathrm{NO}]
+=
+1.23\times10^{12}\
+\mathrm{molecules\,cm^{-3}}.
+\]
+
+\noindent
+Αντίστοιχα:
+
+\[
+[\mathrm{O_3}]
+=
+100(2.46\times10^{10}).
+\]
+
+\[
+[\mathrm{O_3}]
+=
+2.46\times10^{12}\
+\mathrm{molecules\,cm^{-3}}.
+\]
+
+\noindent
+Αντικαθιστώντας:
+
+\[
+\frac{d[\mathrm{NO}]}{dt}
+=
+-(1.80\times10^{-14})
+(1.23\times10^{12})
+(2.46\times10^{12}).
+\]
+
+\[
+\frac{d[\mathrm{NO}]}{dt}
+\simeq
+-5.45\times10^{10}\
+\mathrm{molecules\,cm^{-3}\,s^{-1}}
+\]
+
+\vspace{0.5em}
+
+\noindent
+\textbf{γ) Υπαίθρια περιοχή}
+
+\noindent
+Για την υπαίθρια περιοχή ισχύει:
+
+\[
+[\mathrm{NO}]
+=
+0.1(2.46\times10^{10}).
+\]
+
+\[
+[\mathrm{NO}]
+=
+2.46\times10^9\
+\mathrm{molecules\,cm^{-3}}.
+\]
+
+\noindent
+Η συγκέντρωση του όζοντος
+παραμένει ίδια:
+
+\[
+[\mathrm{O_3}]
+=
+2.46\times10^{12}\
+\mathrm{molecules\,cm^{-3}}.
+\]
+
+\noindent
+Επομένως:
+
+\[
+\frac{d[\mathrm{NO}]}{dt}
+=
+-(1.80\times10^{-14})
+(2.46\times10^9)
+(2.46\times10^{12}).
+\]
+
+
+
+\[
+\frac{d[\mathrm{NO}]}{dt}
+\simeq
+-1.09\times10^8\
+\mathrm{molecules\,cm^{-3}\,s^{-1}}
+\]
+
+\vspace{0.5em}
+
+\noindent
+\textbf{Σύγκριση των δύο περιοχών:}
+
+\noindent
+Ο λόγος των απόλυτων τιμών των ρυθμών
+κατανάλωσης του $\mathrm{NO}$ στην αστική
+και στην υπαίθρια περιοχή είναι:
+
+\[
+\frac{
+\left|\dfrac{d[\mathrm{NO}]}{dt}\right|_{\text{αστική}}
+}{
+\left|\dfrac{d[\mathrm{NO}]}{dt}\right|_{\text{υπαίθρια}}
+}
+=
+\frac{5.45\times10^{10}}
+{1.09\times10^8}=500
+\]
+
+
+
+\noindent
+Επομένως, ο ρυθμός κατανάλωσης του
+$\mathrm{NO}$ στην αστική περιοχή είναι
+$500$ φορές μεγαλύτερος από τον αντίστοιχο
+ρυθμό στην υπαίθρια περιοχή. Η διαφορά αυτή οφείλεται στη μεγαλύτερη
+συγκέντρωση του $\mathrm{NO}$ στην αστική
+περιοχή, καθώς η θερμοκρασία, η σταθερά
+ρυθμού αντίδρασης $k$ και η συγκέντρωση
+του $\mathrm{O_3}$ είναι ίδιες στις δύο
+περιοχές.
+
+\vspace{0.5em}
+
+\noindent
+\textbf{Παρατήρηση:}
+
+\noindent
+Παρόλο που οι ρυθμοί κατανάλωσης του
+$\mathrm{NO}$ διαφέρουν, ο χαρακτηριστικός
+χημικός χρόνος ζωής του $\mathrm{NO}$
+για τη συγκεκριμένη αντίδραση είναι:
+
+\[
+\tau_{\mathrm{NO}}
+=
+\frac{[\mathrm{NO}]}
+{k[\mathrm{NO}][\mathrm{O_3}]}
+=
+\frac{1}{k[\mathrm{O_3}]}.
+\]
+
+\noindent
+Αντικαθιστώντας:
+
+\[
+\tau_{\mathrm{NO}}
+=
+\frac{1}
+{(1.80\times10^{-14})(2.46\times10^{12})}\simeq22.6\ \mathrm{s}
+\]
+
+\vspace{1em}
+\noindent
+Επομένως, ο χαρακτηριστικός χημικός χρόνος
+ζωής του $\mathrm{NO}$ είναι ίδιος στις
+δύο περιοχές, καθώς εξαρτάται από τη
+σταθερά $k$ και τη συγκέντρωση του
+$\mathrm{O_3}$ και όχι από τη συγκέντρωση
+του ίδιου του $\mathrm{NO}$. Ο χρόνος αυτός αντιστοιχεί στον χρόνο
+μείωσης της συγκέντρωσης του $\mathrm{NO}$
+στο $1/e$ της αρχικής της τιμής, εφόσον
+η συγκέντρωση του $\mathrm{O_3}$
+παραμένει σταθερή.
+\end{tcolorbox}
+
+\vspace{1em}
+
+
+\subsection{Θεωρία Μεταβατικής Κατάστασης
+(Transition State)}
+
+\noindent
+Έστω η χημική αντίδραση:
+
+\[
+A+BC\longrightarrow AB+C.
+\]
+
+\vspace{1em}
+\noindent
+Κατά την πραγματοποίηση της αντίδρασης,
+ο δεσμός $B-C$ διασπάται και σχηματίζεται
+ένας νέος δεσμός $A-B$.
+Καθώς τα αντιδρώντα πλησιάζουν μεταξύ τους,
+η ενέργεια του συστήματος αυξάνεται και
+σχηματίζεται ένα ενεργοποιημένο σύμπλοκο
+$ABC^{\ddagger}$ (Activated Complex).
+
+\[
+A+BC\longrightarrow ABC^{\ddagger}.
+\]
+
+\vspace{1em}
+\noindent
+Το ενεργοποιημένο σύμπλοκο αντιστοιχεί
+στη μεταβατική κατάσταση της αντίδρασης
+και μπορεί είτε να επιστρέψει στα αρχικά
+αντιδρώντα είτε να οδηγήσει στον σχηματισμό
+των προϊόντων:
+
+\[
+ABC^{\ddagger}\longrightarrow A+BC
+\]
+
+\[
+ABC^{\ddagger}\longrightarrow AB+C.
+\]
+
+\vspace{1em}
+\noindent
+Επομένως, ο μηχανισμός περιγράφεται ως:
+
+\[
+A+BC
+\rightleftharpoons
+ABC^{\ddagger}
+\longrightarrow
+AB+C
+\]
+
+\vspace{1em}
+\newpage
+\subsubsection*{Ενεργειακό Φράγμα}
+
+\noindent
+Ορίζουμε:
+
+\begin{itemize}
+    \item $E_f$: ενέργεια ενεργοποίησης της
+    προς τα εμπρός αντίδρασης.
+
+    \item $E_r$: ενέργεια ενεργοποίησης της
+    αντίστροφης αντίδρασης.
+\end{itemize}
+
+\noindent
+Στο ενεργειακό διάγραμμα της αντίδρασης,
+η μεταβολή της ενθαλπίας συνδέεται με
+τις δύο ενέργειες ενεργοποίησης:
+
+\[
+\Delta H_r=E_f-E_r
+\]
+
+\vspace{1em}
+\noindent
+Επομένως:
+
+\[
+E_f<E_r
+\quad\Longrightarrow\quad
+\Delta H_r<0
+\quad\Longrightarrow\quad
+\text{Εξώθερμη αντίδραση}
+\]
+
+\[
+E_f>E_r
+\quad\Longrightarrow\quad
+\Delta H_r>0
+\quad\Longrightarrow\quad
+\text{Ενδόθερμη αντίδραση}
+\]
+
+\vspace{1em}
+\noindent
+Το ύψος του ενεργειακού φράγματος εξαρτάται
+από την αναδιάταξη των ηλεκτρονίων κατά
+την πραγματοποίηση της αντίδρασης.
+
+\begin{itemize}
+    \item Αντιδράσεις μεταξύ μορίων:
+    συχνά απαιτούν μεγάλη αναδιάταξη
+    ηλεκτρονίων και παρουσιάζουν υψηλή
+    ενέργεια ενεργοποίησης.
+
+    \item Αντιδράσεις μεταξύ ελεύθερων ριζών
+    και μορίων: συχνά παρουσιάζουν μικρότερη
+    ενέργεια ενεργοποίησης και είναι
+    ταχύτερες στις ατμοσφαιρικές συνθήκες.
+\end{itemize}
+
+\vspace{1em}
+\noindent
+Ενδεικτικές τιμές ενέργειας ενεργοποίησης
+παρουσιάζονται στον ακόλουθο πίνακα:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{c|c}
+\hline
+\textbf{Αντίδραση} &
+$\boldsymbol{E_a}$ ($\mathrm{kJ\,mol^{-1}}$)\\
+\hline
+
+$\mathrm{N_2+O_2\rightarrow N_2O+O}$
+& $538$\\
+
+$\mathrm{CO+O_2\rightarrow CO_2+O}$
+& $251$\\
+
+$\mathrm{O+H_2S\rightarrow OH+HS}$
+& $6.3$\\
+
+\hline
+\end{tabular}
+\end{center}
+
+
+\end{document}
+
+
