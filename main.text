@@ -1142,44 +1142,358 @@ A\underset{k_2}{\overset{k_1}{\rightleftharpoons}}B\xrightarrow{k_3}C,
 
 
 
-\subsubsection{Οξείδωση του CO και ανακύκλωση ριζών}
+\subsubsection{Οικογένεια HO\texorpdfstring{$_x$}{x} και οξείδωση του CO}
 
+\noindent
+Η οικογένεια $\mathrm{HO_x}$ περιλαμβάνει τη
+ρίζα υδροξυλίου $\mathrm{OH}$ (Hydroxyl radical)
+και τη ρίζα υδροϋπεροξυλίου $\mathrm{HO_2}$
+(Hydroperoxyl radical):
 
-
-
-Η οξείδωση του CO αποτελεί το απλούστερο παράδειγμα οξείδωσης ένωσης που περιέχει άνθρακα. Αρχικά:
-\begin{align*}
-\CO+\OH&\longrightarrow\ch{CO_2}+\ch H,\\
-\ch H+\ch{O_2}+M&\longrightarrow\HOtwo+M.
-\end{align*}
-Οι δύο αντιδράσεις γράφονται συνολικά ως:
 \[
-\CO+\OH+\ch{O_2}\longrightarrow\ch{CO_2}+\HOtwo\qquad (1)
+[\mathrm{HO_x}]=[\mathrm{OH}]+[\mathrm{HO_2}].
 \]
-Η σημαντική μεταβολή είναι ότι σχηματίζεται η δραστική ρίζα υδροϋπεροξυλίου $\HOtwo$, η οποία μπορεί να αντιδράσει με NO:
+
+\noindent
+Η οξείδωση του $\mathrm{CO}$ αποτελεί ένα απλό
+παράδειγμα για τη μελέτη της ανακύκλωσης των
+ριζών $\mathrm{HO_x}$ και της σύνδεσής τους
+με την παραγωγή τροποσφαιρικού όζοντος.
+
+\vspace{1em}
+\noindent
+\textbf{\small Φωτοχημικός μηχανισμός}
+
+\begin{align*}
+\mathrm{CO}+\mathrm{OH}+\mathrm{O_2}
+&\longrightarrow \mathrm{CO_2}+\mathrm{HO_2}
+&& (1)\\
+\mathrm{HO_2}+\mathrm{NO}
+&\longrightarrow \mathrm{NO_2}+\mathrm{OH}
+&& (2)\\
+\mathrm{HO_2}+\mathrm{HO_2}
+&\longrightarrow \mathrm{H_2O_2}+\mathrm{O_2}
+&& (3)\\
+\mathrm{H_2O_2}+h\nu
+&\longrightarrow 2\mathrm{OH}
+&& (4)\\
+\mathrm{H_2O_2}+\mathrm{OH}
+&\longrightarrow \mathrm{HO_2}+\mathrm{H_2O}
+&& (5)\\
+\mathrm{NO_2}+h\nu
+&\longrightarrow \mathrm{NO}+\mathrm{O}
+&& (6)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\longrightarrow \mathrm{O_3}+M
+&& (7)\\
+\mathrm{NO}+\mathrm{O_3}
+&\longrightarrow \mathrm{NO_2}+\mathrm{O_2}
+&& (8)\\
+\mathrm{OH}+\mathrm{NO_2}+M
+&\longrightarrow \mathrm{HNO_3}+M
+&& (9)
+\end{align*}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    >=Stealth,
+    every node/.style={font=\small},
+    species/.style={
+        draw=black!60,fill=gray!5,
+        rounded corners=2mm,
+        minimum width=1.65cm,
+        minimum height=0.85cm
+    },
+    flow/.style={-{Stealth[length=2.5mm]},thick}
+]
+% Οικογένεια HOx
+\draw[dashed,black!55,rounded corners=2mm]
+    (-3.05,-0.95) rectangle (3.05,1.05);
+\node[anchor=south east] at (3.05,1.05)
+    {$\mathrm{HO_x}$};
+
+\node[species] (oh) at (-1.9,0) {$\mathrm{OH}$};
+\node[species] (ho2) at (1.9,0) {$\mathrm{HO_2}$};
+
+% Εσωτερική ανακύκλωση
+\draw[flow,blue!75!black]
+    ([yshift=2.8mm]oh.east)
+    -- node[above=2pt] {$\mathrm{CO},\ \mathrm{O_2}\ (1)$}
+    ([yshift=2.8mm]ho2.west);
+\draw[flow,blue!75!black]
+    ([yshift=-2.8mm]ho2.west)
+    -- node[below=2pt] {$\mathrm{NO}\ (2)$}
+    ([yshift=-2.8mm]oh.east);
+
+% Πρωτογενής πηγή OH
+\node[align=center] (source) at (-5.05,0)
+    {$\mathrm{O_3}+h\nu$\\[-1pt]$+\mathrm{H_2O}$};
+\draw[flow,green!50!black]
+    (source.east)
+    -- node[pos=0.35,above=2pt] {$P_{\mathrm{HO_x}}$}
+    (oh.west);
+
+% Καταβόθρες και δεξαμενή
+\node[species] (hno3) at (-1.9,-2.35)
+    {$\mathrm{HNO_3}$};
+\node[species] (h2o2) at (1.9,-2.35)
+    {$\mathrm{H_2O_2}$};
+
+\draw[flow,red!75!black]
+    (oh.south)
+    -- node[left=3pt] {$+\mathrm{NO_2}+M$}
+       node[right=3pt] {$(9)$}
+    (hno3.north);
+
+\draw[flow,red!75!black]
+    (ho2.south)
+    -- node[right=3pt] {$+\mathrm{HO_2}\ (3)$}
+    (h2o2.north);
+
+% Επιστροφή δύο OH από τη δεξαμενή
+\draw[flow,dashed,green!45!black,rounded corners=4pt]
+    (h2o2.south) -- (1.9,-3.3)
+    -- node[below=3pt] {$h\nu\ (4):\ 2\mathrm{OH}$}
+       (-4.4,-3.3)
+    -- (-4.4,-0.65)
+    -- (oh.south west);
+\end{tikzpicture}
+\caption{Ανακύκλωση και απομάκρυνση των ριζών
+της οικογένειας $\mathrm{HO_x}$ κατά την οξείδωση
+του $\mathrm{CO}$. Σχηματική απόδοση της
+διαφάνειας 28. Η αντίδραση $(5)$ παραλείπεται
+από το σχήμα για λόγους απλότητας.}
+\end{figure}
+
+% ==================================================
+\subsubsection*{Ανακύκλωση των ριζών HOx -- Αντιδράσεις (1) και (2)}
+% ==================================================
+
+\noindent
+Η αντίδραση $(1)$ προκύπτει από τον συνδυασμό
+των ακόλουθων αντιδράσεων:
+
+\begin{align*}
+\mathrm{CO}+\mathrm{OH}
+&\longrightarrow \mathrm{CO_2}+\mathrm{H},\\
+\mathrm{H}+\mathrm{O_2}+M
+&\longrightarrow \mathrm{HO_2}+M.
+\end{align*}
+
+\noindent
+Το $\mathrm{CO}$ οξειδώνεται σε $\mathrm{CO_2}$
+και η ρίζα $\mathrm{OH}$ μετατρέπεται σε
+$\mathrm{HO_2}$.
+
+\vspace{0.5em}
+\noindent
+Παρουσία $\mathrm{NO}$, η ρίζα $\mathrm{HO_2}$
+μπορεί να αντιδράσει μέσω της αντίδρασης $(2)$:
+
 \[
-\HOtwo+\NO\longrightarrow\NOtwo+\OH\qquad (2)
+\mathrm{HO_2}+\mathrm{NO}
+\longrightarrow
+\mathrm{NO_2}+\mathrm{OH}
+\qquad (2)
 \]
-Η OH αναγεννάται και μπορεί να οξειδώσει νέο CO. Οι δύο ρίζες ανακυκλώνονται χωρίς καθαρή κατανάλωση της οικογένειας $\HOx$ μέσω των (1) και (2).
 
-Υπάρχουν όμως ανταγωνιστικές οδοί:
-\begin{align*}
-\HOtwo+\HOtwo&\longrightarrow\ch{H_2O_2}+\ch{O_2} &&(3)\\
-\ch{H_2O_2}+h\nu&\longrightarrow2\OH &&(4)\\
-\ch{H_2O_2}+\OH&\longrightarrow\HOtwo+\ch{H_2O} &&(5)
-\end{align*}
-Η (3) αφαιρεί δύο ρίζες $\HOtwo$ και σχηματίζει υπεροξείδιο του υδρογόνου. Το $\ch{H_2O_2}$ μπορεί να λειτουργήσει ως προσωρινή δεξαμενή ριζών: η (4) επιστρέφει δύο OH. Η (5) μετατρέπει υπάρχουσα OH σε $\HOtwo$. Αν το υπεροξείδιο απομακρυνθεί, π.χ. με εναπόθεση, η απώλεια της δραστικής οικογένειας γίνεται πιο μόνιμη.
+\begin{itemize}
+    \item Αναγεννάται η $\mathrm{OH}$,
+    η οποία μπορεί να οξειδώσει νέο μόριο
+    $\mathrm{CO}$.
 
-Οι αντιδράσεις του κύκλου του αζώτου είναι:
-\begin{align*}
-\NOtwo+h\nu&\longrightarrow\NO+\ch O &&(6)\\
-\ch O+\ch{O_2}+M&\longrightarrow\Othree+M &&(7)\\
-\NO+\Othree&\longrightarrow\NOtwo+\ch{O_2} &&(8)\\
-\OH+\NOtwo+M&\longrightarrow\ch{HNO_3}+M &&(9)
-\end{align*}
-Η (9) είναι καταληκτική αντίδραση: το νιτρικό οξύ απομακρύνει ταυτόχρονα μία OH και ένα NO$_2$ από τις ενεργές οικογένειες.
-\lecturefigure{\linewidth}{slide32_HOx_NOx_cycles}{32}{Αριστερά: κύκλος HO$_x$. Δεξιά: κύκλος NO$_x$}
-\paragraph{Ερμηνεία των δύο σχημάτων.} Τα διακεκομμένα πλαίσια δείχνουν τα μέλη της κάθε οικογένειας. Εντός των πλαισίων οι γρήγορες αντιδράσεις ανακυκλώνουν τις ενώσεις. Τα βέλη προς τα έξω αντιστοιχούν σε καταβόθρες ή προϊόντα. Στο αριστερό σχήμα η οξείδωση CO μετατρέπει OH σε HO$_2$, ενώ το NO αντιστρέφει αυτή τη μετατροπή. Στο δεξιό σχήμα υπάρχουν δύο ανταγωνιστικές οδοί οξείδωσης του NO: από όζον και από HO$_2$. Μόνο η δεύτερη δεν απαιτεί κατανάλωση ήδη υπάρχοντος όζοντος.
+    \item Το $\mathrm{NO}$ μετατρέπεται
+    σε $\mathrm{NO_2}$ χωρίς την κατανάλωση
+    όζοντος.
+\end{itemize}
+
+\noindent
+Από τον συνδυασμό των αντιδράσεων $(1)$ και $(2)$
+προκύπτει:
+
+\[
+\mathrm{CO}+\mathrm{O_2}+\mathrm{NO}
+\longrightarrow
+\mathrm{CO_2}+\mathrm{NO_2}.
+\]
+
+\noindent
+Επομένως, οι ρίζες $\mathrm{OH}$ και
+$\mathrm{HO_2}$ ανακυκλώνονται χωρίς καθαρή
+κατανάλωση της οικογένειας $\mathrm{HO_x}$.
+Η διαθεσιμότητα του $\mathrm{NO}$ επηρεάζει
+την ανακύκλωση της $\mathrm{HO_2}$ προς $\mathrm{OH}$
+και, συνεπώς, την κατανομή των ριζών μεταξύ
+των δύο μελών της οικογένειας.
+
+% ==================================================
+\subsubsection*{Προσωρινή δεξαμενή HOx -- Αντιδράσεις (3)--(5)}
+% ==================================================
+
+\noindent
+Η ρίζα $\mathrm{HO_2}$ δεν αντιδρά
+αποκλειστικά με το $\mathrm{NO}$.
+Δύο ρίζες $\mathrm{HO_2}$ μπορούν να
+αντιδράσουν μεταξύ τους:
+
+\[
+2\mathrm{HO_2}
+\longrightarrow
+\mathrm{H_2O_2}+\mathrm{O_2}
+\qquad (3)
+\]
+
+\noindent
+Η αντίδραση $(3)$ αφαιρεί δύο ρίζες από
+την ενεργή οικογένεια $\mathrm{HO_x}$,
+σχηματίζοντας υπεροξείδιο του υδρογόνου
+$\mathrm{H_2O_2}$ (Hydrogen peroxide).
+
+\vspace{0.5em}
+\noindent
+Το $\mathrm{H_2O_2}$ μπορεί να λειτουργήσει
+ως προσωρινή δεξαμενή ριζών, καθώς μέσω
+της φωτόλυσής του αναγεννώνται δύο ρίζες
+$\mathrm{OH}$:
+
+\[
+\mathrm{H_2O_2}+h\nu
+\longrightarrow
+2\mathrm{OH}
+\qquad (4)
+\]
+
+\noindent
+Μπορεί επίσης να αντιδράσει με μία
+ρίζα $\mathrm{OH}$:
+
+\[
+\mathrm{H_2O_2}+\mathrm{OH}
+\longrightarrow
+\mathrm{HO_2}+\mathrm{H_2O}
+\qquad (5)
+\]
+
+\noindent
+Στην αντίδραση $(5)$ μία ρίζα $\mathrm{OH}$
+μετατρέπεται σε μία ρίζα $\mathrm{HO_2}$,
+χωρίς καθαρή μεταβολή του αριθμού των
+ενεργών ριζών $\mathrm{HO_x}$.
+
+\begin{itemize}
+    \item Η αντίδραση $(3)$ αποτελεί καταβόθρα
+    της ενεργής οικογένειας $\mathrm{HO_x}$.
+
+    \item Η αντίδραση $(4)$ επιστρέφει δύο
+    ρίζες στην οικογένεια.
+
+    \item Εάν το $\mathrm{H_2O_2}$ απομακρυνθεί
+    από την ατμόσφαιρα μέσω εναπόθεσης,
+    περιορίζεται η αναγέννηση των ριζών.
+\end{itemize}
+
+% ==================================================
+\subsubsection*{Σύνδεση των οικογενειών HOx και NOx}
+% ==================================================
+
+\noindent
+Οι αντιδράσεις $(6)$, $(7)$ και $(8)$
+αποτελούν τον μηδενικό φωτοχημικό κύκλο
+του όζοντος που μελετήσαμε προηγουμένως.
+
+\noindent
+Η νέα οδός που εισάγεται μέσω της
+αντίδρασης $(2)$ επιτρέπει τον σχηματισμό
+$\mathrm{NO_2}$ χωρίς την κατανάλωση
+ενός μορίου $\mathrm{O_3}$.
+
+\[
+\underbrace{\mathrm{NO}+\mathrm{O_3}
+\longrightarrow\mathrm{NO_2}+\mathrm{O_2}}_
+{\text{Κατανάλωση όζοντος}}
+\qquad (8)
+\]
+
+\[
+\underbrace{\mathrm{NO}+\mathrm{HO_2}
+\longrightarrow\mathrm{NO_2}+\mathrm{OH}}_
+{\text{Χωρίς κατανάλωση όζοντος}}
+\qquad (2)
+\]
+
+\noindent
+Το $\mathrm{NO_2}$ της αντίδρασης $(2)$
+μπορεί στη συνέχεια να φωτολυθεί μέσω της
+$(6)$ και να οδηγήσει στον σχηματισμό όζοντος
+μέσω της $(7)$.
+
+\noindent
+Η αντίδραση $(8)$ συνεχίζει να πραγματοποιείται,
+αλλά η παρουσία $\mathrm{HO_2}$ επιτρέπει
+μία επιπλέον οδό παραγωγής $\mathrm{NO_2}$.
+
+% ==================================================
+\subsubsection*{Τερματισμός της ανακύκλωσης -- Αντίδραση (9)}
+% ==================================================
+
+\noindent
+Μία από τις σημαντικότερες καταληκτικές
+αντιδράσεις του μηχανισμού είναι ο σχηματισμός
+νιτρικού οξέος:
+
+\[
+\mathrm{OH}+\mathrm{NO_2}+M
+\longrightarrow
+\mathrm{HNO_3}+M
+\qquad (9)
+\]
+
+\begin{itemize}
+    \item Απομακρύνεται μία ρίζα $\mathrm{OH}$
+    από την οικογένεια $\mathrm{HO_x}$.
+
+    \item Απομακρύνεται ένα μόριο $\mathrm{NO_2}$
+    από την οικογένεια $\mathrm{NO_x}$.
+
+    \item Περιορίζεται η ανακύκλωση
+    των δύο οικογενειών και, συνεπώς,
+    η δυνατότητα φωτοχημικής παραγωγής όζοντος.
+\end{itemize}
+
+\lecturefigure{\linewidth}{slide32_HOx_NOx_cycles}{32}
+{Οι οικογένειες $\mathrm{HO_x}$ και $\mathrm{NO_x}$
+και η σύνδεσή τους κατά την οξείδωση του $\mathrm{CO}$.}
+
+\noindent
+Συνοψίζοντας, οι αντιδράσεις του μηχανισμού
+επηρεάζουν την ενεργή οικογένεια $\mathrm{HO_x}$
+ως εξής:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{clc}
+\toprule
+Αντίδραση & Διεργασία & $\Delta N_{\mathrm{HO_x}}$\\
+\midrule
+$(1)$ & Ανακύκλωση $\mathrm{OH}\rightarrow\mathrm{HO_2}$ & $0$\\
+$(2)$ & Ανακύκλωση $\mathrm{HO_2}\rightarrow\mathrm{OH}$ & $0$\\
+$(3)$ & Σχηματισμός $\mathrm{H_2O_2}$ & $-2$\\
+$(4)$ & Φωτόλυση $\mathrm{H_2O_2}$ & $+2$\\
+$(5)$ & Ανακύκλωση $\mathrm{OH}\rightarrow\mathrm{HO_2}$ & $0$\\
+$(6)$--$(8)$ & Κύκλος $\mathrm{NO}$--$\mathrm{NO_2}$--$\mathrm{O_3}$ & $0$\\
+$(9)$ & Σχηματισμός $\mathrm{HNO_3}$ & $-1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent
+Η $\Delta N_{\mathrm{HO_x}}$ δηλώνει τη μεταβολή
+του αριθμού των ενεργών ριζών ανά αντίδραση.
+Η φωτοχημεία του όζοντος συνδέεται επομένως
+με την παραγωγή, την ανακύκλωση και την
+απομάκρυνση των ριζών $\mathrm{HO_x}$.
+
 \subsubsection{Πηγές HO\texorpdfstring{$_x$}{x} κατά τη διάρκεια της ημέρας}
 \slide{29--30}
 Εκτός από τη φωτόλυση του όζοντος, οι κυριότερες πρόσθετες πηγές των ριζών είναι:
