@@ -726,89 +726,427 @@ $\mathrm{CO}$, που καταναλώνουν
 
 
 
+
 \subsection{Κύκλος NO--NO\texorpdfstring{$_2$}{2}--O\texorpdfstring{$_3$}{3}}
-\subsubsection{Αντιδράσεις και μηδενικός κύκλος}
-\slide{19--20,39}
-Το $\NOtwo$ φωτολύεται για μήκη κύματος μικρότερα από περίπου 424 nm, σύμφωνα με τη διάλεξη. Ακολουθεί ο σχηματισμός όζοντος και η αντίδρασή του με NO:
+
+\subsubsection{Φωτοχημικός σχηματισμός και κατανάλωση του όζοντος}
+
+\noindent
+Ο απλούστερος φωτοχημικός κύκλος του όζοντος στην τροπόσφαιρα
+συνδέεται άμεσα με τη φωτόλυση του διοξειδίου
+του αζώτου $\mathrm{NO_2}$.
+
+
 \begin{align*}
-\NOtwo+h\nu &\xrightarrow{j_{\NOtwo}}\NO+\ch{O} &&(1)\\
-\ch{O}+\ch{O_2}+M &\xrightarrow{k_2}\Othree+M &&(2)\\
-\Othree+\NO &\xrightarrow{k_3}\NOtwo+\ch{O_2} &&(3)
+\mathrm{NO_2}+h\nu
+&\xrightarrow{j_{\mathrm{NO_2}}}
+\mathrm{NO}+\mathrm{O}
+&& (1)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\xrightarrow{k_2}
+\textcolor{blue}{\mathrm{O_3}}+M
+&& (2)\\
+\textcolor{red}{\mathrm{O_3}}+\mathrm{NO}
+&\xrightarrow{k_3}
+\mathrm{NO_2}+\mathrm{O_2}
+&& (3)
 \end{align*}
-\lecturefigure{0.85\linewidth}{slide39_null_cycle}{39}{Ο φωτοχημικός κύκλος NO--NO$_2$--O$_3$}
-\paragraph{Ερμηνεία του σχήματος.} Η φωτόλυση μετατρέπει το $\NOtwo$ σε NO και ατομικό O. Το O σχηματίζει όζον, αλλά για να ξανασχηματιστεί το $\NOtwo$ μέσω της (3) καταναλώνεται ακριβώς ένα μόριο όζοντος. Με την ολοκλήρωση ενός πλήρους κύκλου, τα συστατικά ανακυκλώνονται χωρίς καθαρή παραγωγή όζοντος.
-\begin{keypoint}
-Η (2) είναι αντίδραση σχηματισμού όζοντος, όχι από μόνη της απόδειξη καθαρής παραγωγής. Για να αυξηθεί το όζον πέρα από την ανακατανομή του μηδενικού κύκλου χρειάζεται μία άλλη οδός μετατροπής του NO σε NO$_2$.
-\end{keypoint}
 
-\subsubsection{Φωτοστατική κατάσταση (PSS)}
-\slide{19}
-Οι συγκεντρώσεις του ατομικού οξυγόνου και του $\NOtwo$ προσαρμόζονται γρήγορα στις επικρατούσες συνθήκες. Για το ατομικό οξυγόνο:
-\[
-\frac{d[\ch O]}{dt}=j_{\NOtwo}[\NOtwo]-k_2[\ch O][\ch{O_2}][M]\simeq 0.
-\]
-\[
-[\ch O]\simeq\frac{j_{\NOtwo}[\NOtwo]}{k_2[\ch{O_2}][M]}.
-\]
-Η παρουσία άφθονου $\ch{O_2}$ και τρίτων σωμάτων επιτρέπει την ταχεία μετατροπή του O σε όζον.
 
-Για το $\NOtwo$, ο ρυθμός απώλειας από φωτόλυση εξισορροπείται από την παραγωγή μέσω της αντίδρασης NO με όζον:
-\[
-j_{\NOtwo}[\NOtwo]\simeq k_3[\Othree][\NO].
-\]
-Η σχέση της φωτοστατικής κατάστασης είναι
-\[
-\boxed{[\Othree]\simeq\frac{j_{\NOtwo}}{k_3}\frac{[\NOtwo]}{[\NO]}}.
-\]
-\paragraph{Φυσική ερμηνεία.} Για δεδομένη θερμοκρασία και ακτινοβολία, υψηλότερος λόγος $[\NOtwo]/[\NO]$ αντιστοιχεί σε υψηλότερο όζον στη φωτοστατική κατάσταση. Μεγαλύτερο $j_{\NOtwo}$ ευνοεί τη φωτόλυση και τον σχηματισμό όζοντος, ενώ μεγαλύτερο $k_3$ ευνοεί την απομάκρυνσή του μέσω NO. Η ενδεικτική τιμή του $j_{\NOtwo}/k_3$ στη διάλεξη αντιστοιχεί σε περίπου 10 ppb, μετά τη μετατροπή σε λόγο ανάμιξης.
-\begin{keypoint}
-Η φωτοστατική κατάσταση δεν σημαίνει ότι οι αντιδράσεις σταματούν ή ότι οι συγκεντρώσεις είναι υποχρεωτικά σταθερές καθ' όλη την ημέρα. Σημαίνει ότι οι αντίθετοι ρυθμοί σχεδόν εξισορροπούνται για τις εκάστοτε συνθήκες. Η απλή σχέση δεν ισχύει αυτούσια όταν άλλες οδοί παραγωγής NO$_2$ (όπως οι περόξυ ρίζες) είναι σημαντικές.
-\end{keypoint}
-\subsubsection{Επίδραση αρχικών συνθηκών}
-\slide{20}
-Σε κλειστό σύστημα που περιλαμβάνει μόνο τις παραπάνω αντιδράσεις:
+\vspace{1em}
+
+\begin{figure}[h]
+\centering
+
+\begin{tikzpicture}[
+    species/.style={
+        draw=black!60,
+        fill=gray!5,
+        rounded corners=2mm,
+        minimum width=2.8cm,
+        minimum height=1.1cm,
+        font=\normalsize
+    },
+    reaction/.style={
+        -{Stealth[length=2.8mm]},
+        thick
+    }
+]
+
+% Χημικά συστατικά
+\node[species] (NO2) at (0,0)
+{$\mathrm{NO_2}$};
+
+\node[species] (NOO) at (5,0)
+{$\mathrm{NO}+\mathrm{O}$};
+
+\node[species] (NOO3) at (10,0)
+{$\mathrm{NO}+\mathrm{O_3}$};
+
+% Φωτόλυση NO2
+\draw[reaction,green!50!black]
+(NO2.east) -- (NOO.west)
+node[midway,above=3pt] {$h\nu$}
+node[midway,below=3pt] {$(1)$};
+
+% Σχηματισμός όζοντος
+\draw[reaction,blue]
+(NOO.east) -- (NOO3.west)
+node[midway,above=3pt] {$+\mathrm{O_2}$}
+node[midway,below=3pt] {$(2)$};
+
+% Κατανάλωση όζοντος και αναγέννηση NO2
+\draw[reaction,red!80!black,rounded corners=5pt]
+(NOO3.south)
+-- (10,-2)
+-- node[above=5pt]
+{$\mathrm{NO}+\mathrm{O_3}
+\longrightarrow
+\mathrm{NO_2}+\mathrm{O_2}$}
+node[below=3pt] {$(3)$}
+(0,-2)
+-- (NO2.south);
+
+% Συμπέρασμα
+\node at (5,-3)
+{\textbf{\small Μηδενικός κύκλος}};
+
+\end{tikzpicture}
+
+\caption{Φωτοχημικός κύκλος
+$\mathrm{NO}$--$\mathrm{NO_2}$--$\mathrm{O_3}$.
+Δεν υπάρχει καθαρή παραγωγή $\mathrm{O_3}$
+ανά κύκλο.}
+
+\end{figure}
+
+
+
+
 \begin{itemize}
-\item Αν $[\Othree]_0=[\NOtwo]_0=0$ και δεν υπάρχει αρχικά ατομικό O, δεν υπάρχει πηγή σχηματισμού όζοντος.
-\item Αν $[\Othree]_0=[\NO]_0=0$, αλλά υπάρχει αρχικά $\NOtwo$, η φωτόλυσή του επιτρέπει τη δημιουργία μιας ποσότητας όζοντος μέχρι τη φωτοστατική κατάσταση.
+    \item Στην αντίδραση $(1)$, το
+    $\mathrm{NO_2}$ φωτολύεται για μήκη
+    κύματος $\lambda<424\,\mathrm{nm}$,
+    παράγοντας μονοξείδιο του αζώτου
+    και ατομικό οξυγόνο.
+
+    \item Στην αντίδραση $(2)$, το ατομικό
+    οξυγόνο αντιδρά με το μοριακό οξυγόνο
+    και σχηματίζεται όζον.
+    Η αντίδραση αυτή αποτελεί την κύρια
+    οδό σχηματισμού όζοντος στην τροπόσφαιρα.
+
+    \item Στην αντίδραση $(3)$, το όζον
+    αντιδρά με το $\mathrm{NO}$ και
+    ανασχηματίζεται $\mathrm{NO_2}$.
+    
+    \item Oι αντιδράσεις $(1)$, $(2)$ και $(3)$
+αποτελούν μηδενικό κύκλο ως προς το όζον,
+καθώς δεν υπάρχει καθαρή παραγωγή $\mathrm{O_3}$. Σε αυτήν την κατάσταση, οι ρυθμοί παραγωγής
+και κατανάλωσης των χημικών συστατικών
+εξισορροπούνται προσεγγιστικά.
 \end{itemize}
-\begin{center}
-\begin{tabular}{cc}
-\toprule Αρχικό NO$_2$ (ppb) & O$_3$ στη φωτοστατική κατάσταση (ppb)\\\midrule
-100 & 27\\
-1000 & 95\\\bottomrule
-\end{tabular}
-\end{center}
-Αυτά είναι τα παραδείγματα της διαφάνειας 20. Η αύξηση του αρχικού NO$_2$ κατά δέκα φορές δεν οδηγεί σε αντίστοιχη αύξηση του όζοντος: η παραγωγή NO μαζί με το O$_3$ ενισχύει και την αντίδραση κατανάλωσης του όζοντος.
-\begin{exam}
-Πώς γίνεται ένας μηδενικός κύκλος να εμφανίζει μη μηδενικό όζον στη φωτοστατική κατάσταση;
 
-Μπορεί να αλλάξει η κατανομή των αρχικών συστατικών, αλλά δεν δημιουργείται νέο όζον ανά ολοκληρωμένο κύκλο. Για συνεχή καθαρή φωτοχημική παραγωγή χρειάζονται πρόσθετες αντιδράσεις.
-\end{exam}
 
+\vspace{1em}
+\noindent
+\textbf{Για να δημιουγηθεί ένα νέο μόριο $\mathrm{NO_2}$, καταναλώνετε ένα μόριο $\mathrm{O_3}$ !}
+
+
+\newpage
+
+\begin{tcolorbox}[
+colback=gray!5,
+colframe=black!60,
+boxrule=0.5pt,
+arc=2mm,
+breakable
+]
+
+\noindent
+\textbf{\small Παράδειγμα:}
+Έστω ο ακόλουθος φωτοχημικός μηχανισμός:
+
+\begin{align*}
+\mathrm{NO_2}+h\nu
+&\xrightarrow{j_{\mathrm{NO_2}}}
+\mathrm{NO}+\mathrm{O}
+&& (1)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\xrightarrow{k_2}
+\mathrm{O_3}+M
+&& (2)\\
+\mathrm{O_3}+\mathrm{NO}
+&\xrightarrow{k_3}
+\mathrm{NO_2}+\mathrm{O_2}
+&& (3)
+\end{align*}
+
+\noindent
+Να προσδιοριστεί η συγκέντρωση του ατομικού
+οξυγόνου $\mathrm{O}$, θεωρώντας ότι
+βρίσκεται σε ψευδοσταθερή κατάσταση (PSSA).
+
+\vspace{0.5em}
+
+\noindent
+\textbf{Λύση:}
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small 1. Νόμοι ταχύτητας}
+
+\vspace{0.5em}
+
+\noindent
+Για την αντίδραση $(1)$:
+
+\[
+r_1=j_{\mathrm{NO_2}}[\mathrm{NO_2}]
+\]
+
+\noindent
+Για την αντίδραση $(2)$:
+
+\[
+r_2=k_2[\mathrm{O}][\mathrm{O_2}][M]
+\]
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small 2. Μεταβολή της συγκέντρωσης
+του ατομικού οξυγόνου}
+
+\begin{itemize}
+    \item Παράγεται μέσω της αντίδρασης $(1)$.
+    \item Καταναλώνεται μέσω της αντίδρασης $(2)$.
+\end{itemize}
+
+\noindent
+Επομένως:
+
+\[
+\frac{d[\mathrm{O}]}{dt}
+=
+r_1-r_2
+\]
+
+\[
+\frac{d[\mathrm{O}]}{dt}
+=
+j_{\mathrm{NO_2}}[\mathrm{NO_2}]
+-k_2[\mathrm{O}][\mathrm{O_2}][M]
+\]
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small 3. Εφαρμογή της προσέγγισης PSSA}
+
+\vspace{0.5em}
+
+
+\[
+\frac{d[\mathrm{O}]}{dt}\simeq 0 \qquad \Longrightarrow \qquad  r_1\simeq r_2
+\]
+
+\noindent
+Αντικαθιστώντας:
+
+\[
+j_{\mathrm{NO_2}}[\mathrm{NO_2}]
+\simeq
+k_2[\mathrm{O}][\mathrm{O_2}][M]
+\]
+
+\noindent
+Επιλύοντας ως προς τη συγκέντρωση
+του ατομικού οξυγόνου:
+
+\[
+[\mathrm{O}]
+\simeq
+\frac{
+j_{\mathrm{NO_2}}[\mathrm{NO_2}]
+}{
+k_2[\mathrm{O_2}][M]
+}
+\]
+
+\end{tcolorbox}
+
+\newpage
+
+\begin{tcolorbox}[
+colback=gray!5,
+colframe=black!60,
+boxrule=0.5pt,
+arc=2mm,
+breakable
+]
+
+\noindent
+\textbf{\small Παράδειγμα:}
+Έστω ο φωτοχημικός κύκλος του όζοντος:
+
+\begin{align*}
+\mathrm{NO_2}+h\nu
+&\xrightarrow{j_{\mathrm{NO_2}}}
+\mathrm{NO}+\mathrm{O}
+&& (1)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\xrightarrow{k_2}
+\mathrm{O_3}+M
+&& (2)\\
+\mathrm{O_3}+\mathrm{NO}
+&\xrightarrow{k_3}
+\mathrm{NO_2}+\mathrm{O_2}
+&& (3)
+\end{align*}
+
+\noindent
+Να προσδιοριστεί η συγκέντρωση του
+όζοντος $\mathrm{O_3}$, θεωρώντας
+ότι το σύστημα βρίσκεται σε
+φωτοστατική κατάσταση (PSS).
+
+\vspace{0.5em}
+
+\noindent
+\textbf{Λύση:}
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small 1. Νόμοι ταχύτητας}
+
+\vspace{0.5em}
+
+\noindent
+Για την αντίδραση $(2)$:
+
+\[
+r_2=k_2[\mathrm{O}][\mathrm{O_2}][M]
+\]
+
+\noindent
+Για την αντίδραση $(3)$:
+
+\[
+r_3=k_3[\mathrm{O_3}][\mathrm{NO}]
+\]
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small 2. Μεταβολή της συγκέντρωσης
+του όζοντος}
+
+\begin{itemize}
+    \item Παράγεται μέσω της αντίδρασης $(2)$.
+    \item Καταναλώνεται μέσω της αντίδρασης $(3)$.
+\end{itemize}
+
+\noindent
+Επομένως:
+
+\[
+\frac{d[\mathrm{O_3}]}{dt}
+=
+r_2-r_3
+\]
+
+\[
+\frac{d[\mathrm{O_3}]}{dt}
+=
+k_2[\mathrm{O}][\mathrm{O_2}][M]
+-k_3[\mathrm{O_3}][\mathrm{NO}]
+\]
+
+\vspace{0.5em}
+
+\noindent
+\textbf{\small 3. Εφαρμογή της φωτοστατικής κατάστασης}
+
+\vspace{0.5em}
+
+\[
+\frac{d[\mathrm{O_3}]}{dt}\simeq 0
+\qquad \Longrightarrow \qquad
+r_2\simeq r_3
+\]
+
+\noindent
+Αντικαθιστώντας:
+
+\[
+k_2[\mathrm{O}][\mathrm{O_2}][M]
+\simeq
+k_3[\mathrm{O_3}][\mathrm{NO}]
+\]
+
+\noindent
+Επιλύοντας ως προς τη συγκέντρωση
+του όζοντος:
+
+\[
+[\mathrm{O_3}]
+\simeq
+\frac{
+k_2[\mathrm{O}][\mathrm{O_2}][M]
+}{
+k_3[\mathrm{NO}]
+}
+\qquad \longrightarrow \qquad 
+[\mathrm{O_3}]
+\simeq
+\frac{j_{\mathrm{NO_2}}}{k_3}
+\frac{[\mathrm{NO_2}]}{[\mathrm{NO}]}
+\]
+
+\vspace{0.5em}
+
+
+\end{tcolorbox}
+
+\newpage
 \subsection{Κύκλος CO--NO--NO\texorpdfstring{$_2$}{2}--O\texorpdfstring{$_3$}{3}}
+
 \subsubsection{Χημικές οικογένειες}
-\slide{23}
+
+\noindent
 Μια χημική οικογένεια περιλαμβάνει ενώσεις που μετασχηματίζονται γρήγορα η μία στην άλλη, ενώ η συνολική οικογένεια παράγεται ή απομακρύνεται μέσω πιο αργών διεργασιών.
 \[
 A\underset{k_2}{\overset{k_1}{\rightleftharpoons}}B\xrightarrow{k_3}C,
 \qquad [A_x]=[A]+[B].
 \]
-\lecturefigure{0.65\linewidth}{slide23_family}{23}{Γρήγορη ανακύκλωση εντός της χημικής οικογένειας $A_x$}
-Αν $k_2\gg k_3$, η μετατροπή μεταξύ A και B είναι ταχύτερη από την απώλεια προς C. Έχουμε $k_1[A]\simeq k_2[B]$. Η αντίδραση προς C απομακρύνει υλικό από την οικογένεια με ρυθμό $k_3[B]$, επομένως
+
+\vspace{1em}
+\noindent
+ Η αντίδραση προς C απομακρύνει υλικό από την οικογένεια με ρυθμό $k_3[B]$, επομένως
 \[
 \frac{d[A_x]}{dt}=-k_3[B],
 \qquad \tau_{A_x}=\tau_B\left(1+\frac{k_2}{k_1}\right),\quad
 \tau_B=\frac{1}{k_3}.
 \]
-Ο χρόνος ζωής της οικογένειας ως προς την τελική καταβόθρα είναι μεγαλύτερος από τον χρόνο ζωής του B ως προς την ίδια καταβόθρα. Η γρήγορη μετατροπή από B σε A δεν αποτελεί απώλεια της οικογένειας.
 
-Στην τροποσφαιρική φωτοχημεία χρησιμοποιούμε τις οικογένειες
+\vspace{1em}
+\noindent
+Η μετατροπή ενός μέλους σε ένα άλλο δεν αποτελεί κατανάλωση της συνολικής οικογένειας. Στην τροποσφαιρική φωτοχημεία χρησιμοποιούμε τις οικογένειες
 \[
-\boxed{[\HOx]=[\OH]+[\HOtwo]},\qquad
-\boxed{[\NOx]=[\NO]+[\NOtwo]}.
+[\HOx]=[\OH]+[\HOtwo],\qquad
+[\NOx]=[\NO]+[\NOtwo]
 \]
+
+
+
 \subsubsection{Οξείδωση του CO και ανακύκλωση ριζών}
-\slide{24--28}
+
+
+
+
 Η οξείδωση του CO αποτελεί το απλούστερο παράδειγμα οξείδωσης ένωσης που περιέχει άνθρακα. Αρχικά:
 \begin{align*}
 \CO+\OH&\longrightarrow\ch{CO_2}+\ch H,\\
@@ -953,6 +1291,17 @@ k_{\CO+\OH}[\CO][\OH]\simeq k_{\HOtwo+\NO}[\HOtwo][\NO].
 \begin{keypoint}
 Μεγάλη OPE δεν σημαίνει αναγκαστικά μεγάλη απόλυτη παραγωγή όζοντος. Σε πολύ χαμηλά NO$_x$ μπορεί να παράγονται λίγα μόρια όζοντος ανά μονάδα χρόνου, παρότι κάθε μόριο NO$_x$ είναι αποδοτικό.
 \end{keypoint}
+
+
+
+
+
+
+
+
+
+
+
 
 \subsection{Οξείδωση μεθανίου και NMVOC}
 \subsubsection{Κύκλος CH\texorpdfstring{$_4$}{4}--NO--NO\texorpdfstring{$_2$}{2}--O\texorpdfstring{$_3$}{3}}
