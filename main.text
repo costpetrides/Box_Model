@@ -1142,208 +1142,310 @@ A\underset{k_2}{\overset{k_1}{\rightleftharpoons}}B\xrightarrow{k_3}C,
 
 
 
-\subsubsection{Οικογένεια HO\texorpdfstring{$_x$}{x} και οξείδωση του CO}
+\subsubsection{Οικογένεια HO\texorpdfstring{$_x$}{x}
+και οξείδωση του CO}
 
 \noindent
-Η οικογένεια $\mathrm{HO_x}$ περιλαμβάνει τη
-ρίζα υδροξυλίου $\mathrm{OH}$ (Hydroxyl radical)
+Η οικογένεια $\mathrm{HO_x}$ περιλαμβάνει
+τη ρίζα υδροξυλίου $\mathrm{OH}$ (Hydroxyl radical)
 και τη ρίζα υδροϋπεροξυλίου $\mathrm{HO_2}$
 (Hydroperoxyl radical):
 
 \[
-[\mathrm{HO_x}]=[\mathrm{OH}]+[\mathrm{HO_2}].
+[\mathrm{HO_x}]
+=
+[\mathrm{OH}]+[\mathrm{HO_2}].
 \]
 
 \noindent
-Η οξείδωση του $\mathrm{CO}$ αποτελεί ένα απλό
-παράδειγμα για τη μελέτη της ανακύκλωσης των
-ριζών $\mathrm{HO_x}$ και της σύνδεσής τους
-με την παραγωγή τροποσφαιρικού όζοντος.
+Η οξείδωση του $\mathrm{CO}$ αποτελεί ένα
+απλό παράδειγμα για την κατανόηση της
+ανακύκλωσης των ριζών $\mathrm{HO_x}$
+και της καθαρής παραγωγής όζοντος
+στην τροπόσφαιρα.
 
 \vspace{1em}
+
 \noindent
 \textbf{\small Φωτοχημικός μηχανισμός}
 
 \begin{align*}
 \mathrm{CO}+\mathrm{OH}+\mathrm{O_2}
-&\longrightarrow \mathrm{CO_2}+\mathrm{HO_2}
+&\longrightarrow
+\mathrm{CO_2}+\mathrm{HO_2}
 && (1)\\
 \mathrm{HO_2}+\mathrm{NO}
-&\longrightarrow \mathrm{NO_2}+\mathrm{OH}
+&\longrightarrow
+\mathrm{NO_2}+\mathrm{OH}
 && (2)\\
 \mathrm{HO_2}+\mathrm{HO_2}
-&\longrightarrow \mathrm{H_2O_2}+\mathrm{O_2}
+&\longrightarrow
+\mathrm{H_2O_2}+\mathrm{O_2}
 && (3)\\
 \mathrm{H_2O_2}+h\nu
-&\longrightarrow 2\mathrm{OH}
+&\longrightarrow
+2\mathrm{OH}
 && (4)\\
 \mathrm{H_2O_2}+\mathrm{OH}
-&\longrightarrow \mathrm{HO_2}+\mathrm{H_2O}
+&\longrightarrow
+\mathrm{HO_2}+\mathrm{H_2O}
 && (5)\\
 \mathrm{NO_2}+h\nu
-&\longrightarrow \mathrm{NO}+\mathrm{O}
+&\longrightarrow
+\mathrm{NO}+\mathrm{O}
 && (6)\\
 \mathrm{O}+\mathrm{O_2}+M
-&\longrightarrow \mathrm{O_3}+M
+&\longrightarrow
+\mathrm{O_3}+M
 && (7)\\
 \mathrm{NO}+\mathrm{O_3}
-&\longrightarrow \mathrm{NO_2}+\mathrm{O_2}
+&\longrightarrow
+\mathrm{NO_2}+\mathrm{O_2}
 && (8)\\
 \mathrm{OH}+\mathrm{NO_2}+M
-&\longrightarrow \mathrm{HNO_3}+M
+&\longrightarrow
+\mathrm{HNO_3}+M
 && (9)
 \end{align*}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.93\linewidth]{slide28_HOx_original.jpg}
-    \caption{Οικογένεια $\mathrm{HO_x}$ κατά την οξείδωση
-    του $\mathrm{CO}$ (αυθεντικό σχήμα της διαφάνειας 28).}
+    \includegraphics[width=0.7\linewidth]{3.png}
+    \caption{Οικογένεια $\mathrm{HO_x}$ κατά
+    την οξείδωση του $\mathrm{CO}$}
     \label{fig:HOx_CO_cycle}
 \end{figure}
 
-\noindent
-Στο σχήμα, το διακεκομμένο πλαίσιο περιλαμβάνει
-τις ενεργές ρίζες $\mathrm{OH}$ και $\mathrm{HO_2}$.
-Τα βέλη αντιστοιχούν στις εξής διεργασίες:
-
-\begin{itemize}
-    \item Το εισερχόμενο βέλος από το $\mathrm{O_3}$
-    προς την $\mathrm{OH}$ εκφράζει την πρωτογενή
-    παραγωγή ριζών $P_{\mathrm{HO_x}}$ μέσω της
-    φωτόλυσης του όζοντος και της επακόλουθης
-    αντίδρασης του $\mathrm{O}(^1\mathrm{D})$
-    με τους υδρατμούς.
-
-    \item Τα δύο οριζόντια βέλη εκφράζουν την
-    οξείδωση του $\mathrm{CO}$ (1) και την αναγέννηση
-    της $\mathrm{OH}$ παρουσία $\mathrm{NO}$ (2).
-
-    \item Το κατακόρυφο βέλος από την $\mathrm{HO_2}$
-    προς το $\mathrm{H_2O_2}$ αντιστοιχεί στην
-    αντίδραση (3). Το μωβ διακεκομμένο βέλος δείχνει
-    ότι η προσωρινή αυτή δεξαμενή μπορεί να επιστρέψει
-    ρίζες στην οικογένεια μέσω της φωτόλυσης (4).
-    Η αντίδραση (5) μετατρέπει $\mathrm{OH}$ σε
-    $\mathrm{HO_2}$ χωρίς καθαρή παραγωγή ριζών.
-
-    \item Ο μικρός εσωτερικός κύκλος
-    $\mathrm{NO}$--$\mathrm{NO_2}$ αντιστοιχεί
-    στις αντιδράσεις (6)--(8). Η διακεκομμένη
-    διαδρομή προς το κυκλωμένο $\mathrm{O_3}$
-    δείχνει την καθαρή παραγωγή νέου όζοντος όταν
-    το $\mathrm{NO_2}$ σχηματίζεται μέσω της (2)
-    και όχι μέσω της κατανάλωσης όζοντος στην (8).
-
-    \item Το κατακόρυφο βέλος από την $\mathrm{OH}$
-    προς το $\mathrm{HNO_3}$ αντιστοιχεί στην
-    καταληκτική αντίδραση (9), η οποία αφαιρεί
-    μία ρίζα $\mathrm{OH}$ και ένα μόριο
-    $\mathrm{NO_2}$ από τις ενεργές οικογένειες.
-\end{itemize}
-
 
 % ==================================================
-\subsubsection*{Ανακύκλωση των ριζών HOx -- Αντιδράσεις (1) και (2)}
+\subsubsection*{Περιγραφή του φωτοχημικού μηχανισμού}
 % ==================================================
 
 \noindent
-Η αντίδραση $(1)$ προκύπτει από τον συνδυασμό
-των ακόλουθων αντιδράσεων:
+\textbf{\small 1. Ο μηδενικός κύκλος του όζοντος}
+
+\vspace{0.5em}
+
+\noindent
+Όπως εξετάσαμε προηγουμένως, οι αντιδράσεις
+$(6)$, $(7)$ και $(8)$ αποτελούν μηδενικό
+κύκλο ως προς το όζον.
 
 \begin{align*}
-\mathrm{CO}+\mathrm{OH}
-&\longrightarrow \mathrm{CO_2}+\mathrm{H},\\
-\mathrm{H}+\mathrm{O_2}+M
-&\longrightarrow \mathrm{HO_2}+M.
+\textcolor{green!50!black}{\mathrm{NO_2}}+h\nu
+&\longrightarrow\mathrm{NO}+\mathrm{O}
+&& (6)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\longrightarrow \textcolor{blue}{\mathrm{O_3}}+M
+&& (7)\\
+\mathrm{NO}+\textcolor{red}{\mathrm{O_3}}
+&\longrightarrow\textcolor{green!50!black}{\mathrm{NO_2}}+\mathrm{O_2}
+&& (8)
+\end{align*}
+
+\vspace{1em}
+\noindent
+Για την παραγωγή ενός μορίου $\mathrm{NO_2}$
+μέσω της αντίδρασης $(8)$ απαιτείται η
+κατανάλωση ενός μορίου $\mathrm{O_3}$.
+
+\vspace{1em}
+\noindent
+Επομένως, για να υπάρξει καθαρή παραγωγή
+όζοντος, πρέπει το $\textcolor{green!50!black}{\mathrm{NO_2}}$ να
+παράγεται μέσω μιας εναλλακτικής οδού,
+χωρίς την κατανάλωση όζοντος.
+
+
+\vspace{1em}
+
+\noindent
+\textbf{\small 2. Έναρξη του μηχανισμού --
+Παραγωγή OH}
+
+\vspace{0.5em}
+
+\noindent
+Η οικογένεια $\mathrm{HO_x}$ τροφοδοτείται
+μέσω της φωτόλυσης του όζοντος και της
+αντίδρασης του διεγερμένου ατομικού
+οξυγόνου με τους υδρατμούς:
+
+\begin{align*}
+\mathrm{O_3}+h\nu
+&\longrightarrow
+\mathrm{O_2}+\mathrm{O}(^1\mathrm{D})\\
+\mathrm{O}(^1\mathrm{D})+\mathrm{H_2O}
+&\longrightarrow 2\mathrm{OH}
 \end{align*}
 
 \noindent
-Το $\mathrm{CO}$ οξειδώνεται σε $\mathrm{CO_2}$
-και η ρίζα $\mathrm{OH}$ μετατρέπεται σε
-$\mathrm{HO_2}$.
+Οι παραγόμενες ρίζες $\mathrm{OH}$
+δίνουν το έναυσμα για την οξείδωση
+του $\mathrm{CO}$. Στο σχήμα, η διεργασία αυτή αντιστοιχεί
+στο εισερχόμενο βέλος $P_{\mathrm{HO_x}}$.
+
+
+\newpage
+
+\noindent
+\textbf{\small 3. Οξείδωση του CO --
+Παραγωγή HO2}
 
 \vspace{0.5em}
+
 \noindent
-Παρουσία $\mathrm{NO}$, η ρίζα $\mathrm{HO_2}$
-μπορεί να αντιδράσει μέσω της αντίδρασης $(2)$:
+Μέσω της αντίδρασης $(1)$, το $\mathrm{CO}$
+οξειδώνεται σε $\mathrm{CO_2}$ και η
+ρίζα $\mathrm{OH}$ μετατρέπεται σε
+$\mathrm{HO_2}$.
+
+\[
+\mathrm{CO}+\mathrm{OH}+\mathrm{O_2}
+\longrightarrow
+\mathrm{CO_2}+\textcolor{blue}{\mathrm{HO_2}}
+\qquad (1)
+\]
+
+
+
+
+\vspace{1em}
+
+\noindent
+\textbf{\small 4. Παραγωγή NO2 χωρίς
+κατανάλωση όζοντος}
+
+\vspace{0.5em}
+
+\noindent
+Η παραγόμενη ρίζα $\mathrm{HO_2}$ μπορεί
+να αντιδράσει με το $\mathrm{NO}$ μέσω
+της αντίδρασης $(2)$:
 
 \[
 \mathrm{HO_2}+\mathrm{NO}
 \longrightarrow
-\mathrm{NO_2}+\mathrm{OH}
+\textcolor{blue}{\mathrm{NO_2}}+\mathrm{OH}
 \qquad (2)
 \]
 
 \begin{itemize}
-    \item Αναγεννάται η $\mathrm{OH}$,
-    η οποία μπορεί να οξειδώσει νέο μόριο
-    $\mathrm{CO}$.
+    \item Το $\mathrm{NO}$ μετατρέπεται σε
+    $\mathrm{NO_2}$ χωρίς να καταναλώνεται
+    όζον.
 
-    \item Το $\mathrm{NO}$ μετατρέπεται
-    σε $\mathrm{NO_2}$ χωρίς την κατανάλωση
-    όζοντος.
+    \item Αναγεννάται η ρίζα $\mathrm{OH}$,
+    η οποία μπορεί να συμμετάσχει ξανά
+    στην οξείδωση του $\mathrm{CO}$
+    μέσω της αντίδρασης $(1)$.
 \end{itemize}
 
 \noindent
-Από τον συνδυασμό των αντιδράσεων $(1)$ και $(2)$
-προκύπτει:
+Επομένως, οι αντιδράσεις $(1)$ και $(2)$
+οδηγούν στην ανακύκλωση των ριζών
+$\mathrm{OH}$ και $\mathrm{HO_2}$,
+χωρίς καθαρή κατανάλωση της
+οικογένειας $\mathrm{HO_x}$.
 
-\[
-\mathrm{CO}+\mathrm{O_2}+\mathrm{NO}
-\longrightarrow
-\mathrm{CO_2}+\mathrm{NO_2}.
-\]
+
+\vspace{1em}
 
 \noindent
-Επομένως, οι ρίζες $\mathrm{OH}$ και
-$\mathrm{HO_2}$ ανακυκλώνονται χωρίς καθαρή
-κατανάλωση της οικογένειας $\mathrm{HO_x}$.
-Η διαθεσιμότητα του $\mathrm{NO}$ επηρεάζει
-την ανακύκλωση της $\mathrm{HO_2}$ προς $\mathrm{OH}$
-και, συνεπώς, την κατανομή των ριζών μεταξύ
-των δύο μελών της οικογένειας.
+\textbf{\small 5. Παραγωγή νέου όζοντος}
+
+\vspace{0.5em}
+
+\noindent
+Το $\mathrm{NO_2}$ που παράγεται μέσω
+της αντίδρασης $(2)$ φωτολύεται μέσω
+της αντίδρασης $(6)$, παράγοντας
+ατομικό οξυγόνο.
+
+\begin{align*}
+\mathrm{NO_2}+h\nu
+&\longrightarrow
+\mathrm{NO}+\mathrm{O}
+&& (6)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\longrightarrow
+\textcolor{blue}{\mathrm{O_3}}+M
+&& (7)
+\end{align*}
+
+\vspace{1em}
+\noindent
+Για την παραγωγή 
+$\mathrm{NO_2}$ μέσω της αντίδρασης
+$(2)$ δεν καταναλώθηκε όζον, το
+$\mathrm{O_3}$ που σχηματίζεται μέσω
+της αντίδρασης $(7)$ αποτελεί καθαρή
+παραγωγή όζοντος στον συγκεκριμένο κύκλο ($(1)$, $(2)$, $(6)$ $(7)$).  Η αντίδραση $(8)$ εξακολουθεί να
+πραγματοποιείται, αλλά πλέον υπάρχει
+και η εναλλακτική οδός παραγωγής
+$\mathrm{NO_2}$ μέσω της αντίδρασης $(2)$.
+
 
 % ==================================================
-\subsubsection*{Προσωρινή δεξαμενή HOx -- Αντιδράσεις (3)--(5)}
+\subsubsection*{Ανταγωνιστικές αντιδράσεις}
 % ==================================================
+
+\noindent
+\textbf{\small 6. Κατανάλωση HO2 --
+Δημιουργία προσωρινής δεξαμενής}
+
+\vspace{0.5em}
 
 \noindent
 Η ρίζα $\mathrm{HO_2}$ δεν αντιδρά
-αποκλειστικά με το $\mathrm{NO}$.
-Δύο ρίζες $\mathrm{HO_2}$ μπορούν να
-αντιδράσουν μεταξύ τους:
+αποκλειστικά με το $\mathrm{NO}$.  Οι αντιδράσεις $(2)$ και $(3)$ είναι ανταγωνιστικές,  περιορίζοντας την
+ανακύκλωση των ριζών και την παραγωγή
+νέου όζοντος.
+
 
 \[
-2\mathrm{HO_2}
+\mathrm{HO_2}+\mathrm{HO_2}
 \longrightarrow
 \mathrm{H_2O_2}+\mathrm{O_2}
 \qquad (3)
 \]
 
+\begin{itemize}
+    \item Καταναλώνονται δύο ρίζες
+    $\mathrm{HO_2}$.
+
+    \item Παράγεται υπεροξείδιο του
+    υδρογόνου $\mathrm{H_2O_2}$
+    (Hydrogen peroxide).
+
+    \item Δεν παράγεται $\mathrm{NO_2} \quad \rightarrow \quad \mathrm{O_3} $ 
+\end{itemize}
+
+\newpage
+
 \noindent
-Η αντίδραση $(3)$ αφαιρεί δύο ρίζες από
-την ενεργή οικογένεια $\mathrm{HO_x}$,
-σχηματίζοντας υπεροξείδιο του υδρογόνου
-$\mathrm{H_2O_2}$ (Hydrogen peroxide).
+\textbf{\small 7. Ανακύκλωση  ριζών}
 
 \vspace{0.5em}
+
 \noindent
-Το $\mathrm{H_2O_2}$ μπορεί να λειτουργήσει
-ως προσωρινή δεξαμενή ριζών, καθώς μέσω
-της φωτόλυσής του αναγεννώνται δύο ρίζες
-$\mathrm{OH}$:
+Το $\mathrm{H_2O_2}$ που σχηματίζεται
+μέσω της αντίδρασης $(3)$ μπορεί
+να φωτολυθεί και να επιστρέψει δύο
+ρίζες $\mathrm{OH}$ στην οικογένεια
+$\mathrm{HO_x}$:
 
 \[
 \mathrm{H_2O_2}+h\nu
-\longrightarrow
-2\mathrm{OH}
+\longrightarrow2\mathrm{OH}
 \qquad (4)
 \]
 
 \noindent
-Μπορεί επίσης να αντιδράσει με μία
-ρίζα $\mathrm{OH}$:
+Οι ρίζες αυτές μπορούν να συμμετάσχουν
+ξανά στην οξείδωση του $\mathrm{CO}$
+μέσω της $(1)$. Επιπλέον, το $\mathrm{H_2O_2}$ μπορεί
+να αντιδράσει με τη ρίζα $\mathrm{OH}$:
 
 \[
 \mathrm{H_2O_2}+\mathrm{OH}
@@ -1353,24 +1455,96 @@ $\mathrm{OH}$:
 \]
 
 \noindent
-Στην αντίδραση $(5)$ μία ρίζα $\mathrm{OH}$
-μετατρέπεται σε μία ρίζα $\mathrm{HO_2}$,
-χωρίς καθαρή μεταβολή του αριθμού των
-ενεργών ριζών $\mathrm{HO_x}$.
+Μέσω της αντίδρασης $(5)$, η
+$\mathrm{OH}$ μετατρέπεται σε $\mathrm{HO_2}$,
+χωρίς καθαρή μεταβολή της οικογένειας
+$\mathrm{HO_x}$.
+
+
+\vspace{1em}
+
+\noindent
+\textbf{\small 8. Τερματισμός της
+ανακύκλωσης}
+
+\vspace{0.5em}
+
+\noindent
+Η $\mathrm{OH}$ μπορεί επίσης να
+αντιδράσει με το $\mathrm{NO_2}$,
+οδηγώντας στον σχηματισμό νιτρικού οξέος:
+
+\[
+\mathrm{OH}+\mathrm{NO_2}+M
+\longrightarrow
+\mathrm{HNO_3}+M
+\qquad (9)
+\]
+
+\noindent
+Η αντίδραση $(9)$ αποτελεί καταληκτική
+αντίδραση, καθώς:
 
 \begin{itemize}
-    \item Η αντίδραση $(3)$ αποτελεί καταβόθρα
-    της ενεργής οικογένειας $\mathrm{HO_x}$.
+    \item Απομακρύνει μία ρίζα
+    $\mathrm{OH}$ από την οικογένεια
+    $\mathrm{HO_x}$.
 
-    \item Η αντίδραση $(4)$ επιστρέφει δύο
-    ρίζες στην οικογένεια.
+    \item Απομακρύνει ένα μόριο
+    $\mathrm{NO_2}$ από την οικογένεια
+    $\mathrm{NO_x}$.
 
-    \item Εάν το $\mathrm{H_2O_2}$ απομακρυνθεί
-    από την ατμόσφαιρα μέσω εναπόθεσης,
-    περιορίζεται η αναγέννηση των ριζών.
+    \item Περιορίζει την ανακύκλωση των δύο
+    οικογενειών και την παραγωγή όζοντος.
 \end{itemize}
 
+
 % ==================================================
+\subsubsection*{Συνολική εικόνα του μηχανισμού}
+% ==================================================
+
+\noindent
+Η βασική ακολουθία αντιδράσεων που οδηγεί
+στην καθαρή παραγωγή όζοντος είναι:
+
+\[
+\boxed{
+\mathrm{OH}
+\xrightarrow{(1)}
+\mathrm{HO_2}
+\xrightarrow{(2)}
+\mathrm{NO_2}
+\xrightarrow{(6)}
+\mathrm{O}
+\xrightarrow{(7)}
+\mathrm{O_3}
+}
+\]
+
+\noindent
+Οι υπόλοιπες αντιδράσεις καθορίζουν
+τη διαθεσιμότητα των ριζών, την
+ανακύκλωσή τους και την αποτελεσματικότητα
+της παραγωγής όζοντος.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{cl}
+\toprule
+Αντιδράσεις & Ρόλος στον μηχανισμό\\
+\midrule
+$(1), (2)$ & Ανακύκλωση ριζών $\mathrm{HO_x}$\\
+$(3)$ & Σχηματισμός προσωρινής δεξαμενής\\
+$(4)$ & Αναγέννηση ριζών $\mathrm{OH}$\\
+$(5)$ & Μετατροπή $\mathrm{OH}$ σε $\mathrm{HO_2}$\\
+$(6), (7)$ & Σχηματισμός όζοντος\\
+$(8)$ & Κατανάλωση όζοντος\\
+$(9)$ & Τερματισμός της ανακύκλωσης\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
 \subsubsection*{Σύνδεση των οικογενειών HOx και NOx}
 % ==================================================
 
@@ -1629,6 +1803,15 @@ k_{\CO+\OH}[\CO][\OH]\simeq k_{\HOtwo+\NO}[\HOtwo][\NO].
 \begin{keypoint}
 Μεγάλη OPE δεν σημαίνει αναγκαστικά μεγάλη απόλυτη παραγωγή όζοντος. Σε πολύ χαμηλά NO$_x$ μπορεί να παράγονται λίγα μόρια όζοντος ανά μονάδα χρόνου, παρότι κάθε μόριο NO$_x$ είναι αποδοτικό.
 \end{keypoint}
+
+
+
+
+
+
+
+
+
 
 
 
