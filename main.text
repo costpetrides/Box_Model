@@ -1195,76 +1195,53 @@ A\underset{k_2}{\overset{k_1}{\rightleftharpoons}}B\xrightarrow{k_3}C,
 \end{align*}
 
 \begin{figure}[H]
-\centering
-\begin{tikzpicture}[
-    >=Stealth,
-    every node/.style={font=\small},
-    species/.style={
-        draw=black!60,fill=gray!5,
-        rounded corners=2mm,
-        minimum width=1.65cm,
-        minimum height=0.85cm
-    },
-    flow/.style={-{Stealth[length=2.5mm]},thick}
-]
-% Οικογένεια HOx
-\draw[dashed,black!55,rounded corners=2mm]
-    (-3.05,-0.95) rectangle (3.05,1.05);
-\node[anchor=south east] at (3.05,1.05)
-    {$\mathrm{HO_x}$};
-
-\node[species] (oh) at (-1.9,0) {$\mathrm{OH}$};
-\node[species] (ho2) at (1.9,0) {$\mathrm{HO_2}$};
-
-% Εσωτερική ανακύκλωση
-\draw[flow,blue!75!black]
-    ([yshift=2.8mm]oh.east)
-    -- node[above=2pt] {$\mathrm{CO},\ \mathrm{O_2}\ (1)$}
-    ([yshift=2.8mm]ho2.west);
-\draw[flow,blue!75!black]
-    ([yshift=-2.8mm]ho2.west)
-    -- node[below=2pt] {$\mathrm{NO}\ (2)$}
-    ([yshift=-2.8mm]oh.east);
-
-% Πρωτογενής πηγή OH
-\node[align=center] (source) at (-5.05,0)
-    {$\mathrm{O_3}+h\nu$\\[-1pt]$+\mathrm{H_2O}$};
-\draw[flow,green!50!black]
-    (source.east)
-    -- node[pos=0.35,above=2pt] {$P_{\mathrm{HO_x}}$}
-    (oh.west);
-
-% Καταβόθρες και δεξαμενή
-\node[species] (hno3) at (-1.9,-2.35)
-    {$\mathrm{HNO_3}$};
-\node[species] (h2o2) at (1.9,-2.35)
-    {$\mathrm{H_2O_2}$};
-
-\draw[flow,red!75!black]
-    (oh.south)
-    -- node[left=3pt] {$+\mathrm{NO_2}+M$}
-       node[right=3pt] {$(9)$}
-    (hno3.north);
-
-\draw[flow,red!75!black]
-    (ho2.south)
-    -- node[right=3pt] {$+\mathrm{HO_2}\ (3)$}
-    (h2o2.north);
-
-% Επιστροφή δύο OH από τη δεξαμενή
-\draw[flow,dashed,green!45!black,rounded corners=4pt]
-    (h2o2.south) -- (1.9,-3.3)
-    -- node[below=3pt] {$h\nu\ (4):\ 2\mathrm{OH}$}
-       (-4.4,-3.3)
-    -- (-4.4,-0.65)
-    -- (oh.south west);
-\end{tikzpicture}
-\caption{Ανακύκλωση και απομάκρυνση των ριζών
-της οικογένειας $\mathrm{HO_x}$ κατά την οξείδωση
-του $\mathrm{CO}$. Σχηματική απόδοση της
-διαφάνειας 28. Η αντίδραση $(5)$ παραλείπεται
-από το σχήμα για λόγους απλότητας.}
+    \centering
+    \includegraphics[width=0.93\linewidth]{slide28_HOx_original.jpg}
+    \caption{Οικογένεια $\mathrm{HO_x}$ κατά την οξείδωση
+    του $\mathrm{CO}$ (αυθεντικό σχήμα της διαφάνειας 28).}
+    \label{fig:HOx_CO_cycle}
 \end{figure}
+
+\noindent
+Στο σχήμα, το διακεκομμένο πλαίσιο περιλαμβάνει
+τις ενεργές ρίζες $\mathrm{OH}$ και $\mathrm{HO_2}$.
+Τα βέλη αντιστοιχούν στις εξής διεργασίες:
+
+\begin{itemize}
+    \item Το εισερχόμενο βέλος από το $\mathrm{O_3}$
+    προς την $\mathrm{OH}$ εκφράζει την πρωτογενή
+    παραγωγή ριζών $P_{\mathrm{HO_x}}$ μέσω της
+    φωτόλυσης του όζοντος και της επακόλουθης
+    αντίδρασης του $\mathrm{O}(^1\mathrm{D})$
+    με τους υδρατμούς.
+
+    \item Τα δύο οριζόντια βέλη εκφράζουν την
+    οξείδωση του $\mathrm{CO}$ (1) και την αναγέννηση
+    της $\mathrm{OH}$ παρουσία $\mathrm{NO}$ (2).
+
+    \item Το κατακόρυφο βέλος από την $\mathrm{HO_2}$
+    προς το $\mathrm{H_2O_2}$ αντιστοιχεί στην
+    αντίδραση (3). Το μωβ διακεκομμένο βέλος δείχνει
+    ότι η προσωρινή αυτή δεξαμενή μπορεί να επιστρέψει
+    ρίζες στην οικογένεια μέσω της φωτόλυσης (4).
+    Η αντίδραση (5) μετατρέπει $\mathrm{OH}$ σε
+    $\mathrm{HO_2}$ χωρίς καθαρή παραγωγή ριζών.
+
+    \item Ο μικρός εσωτερικός κύκλος
+    $\mathrm{NO}$--$\mathrm{NO_2}$ αντιστοιχεί
+    στις αντιδράσεις (6)--(8). Η διακεκομμένη
+    διαδρομή προς το κυκλωμένο $\mathrm{O_3}$
+    δείχνει την καθαρή παραγωγή νέου όζοντος όταν
+    το $\mathrm{NO_2}$ σχηματίζεται μέσω της (2)
+    και όχι μέσω της κατανάλωσης όζοντος στην (8).
+
+    \item Το κατακόρυφο βέλος από την $\mathrm{OH}$
+    προς το $\mathrm{HNO_3}$ αντιστοιχεί στην
+    καταληκτική αντίδραση (9), η οποία αφαιρεί
+    μία ρίζα $\mathrm{OH}$ και ένα μόριο
+    $\mathrm{NO_2}$ από τις ενεργές οικογένειες.
+\end{itemize}
+
 
 % ==================================================
 \subsubsection*{Ανακύκλωση των ριζών HOx -- Αντιδράσεις (1) και (2)}
@@ -1432,6 +1409,53 @@ $(6)$ και να οδηγήσει στον σχηματισμό όζοντος
 Η αντίδραση $(8)$ συνεχίζει να πραγματοποιείται,
 αλλά η παρουσία $\mathrm{HO_2}$ επιτρέπει
 μία επιπλέον οδό παραγωγής $\mathrm{NO_2}$.
+
+\vspace{0.5em}
+\noindent
+\textbf{\small Πώς παράγεται τελικά νέο όζον;}
+
+\begin{align*}
+\mathrm{CO}+\mathrm{OH}+\mathrm{O_2}
+&\longrightarrow\mathrm{CO_2}+\mathrm{HO_2}
+&& (1)\\
+\mathrm{HO_2}+\mathrm{NO}
+&\longrightarrow\mathrm{NO_2}+\mathrm{OH}
+&& (2)\\
+\mathrm{NO_2}+h\nu
+&\longrightarrow\mathrm{NO}+\mathrm{O}
+&& (6)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\longrightarrow\mathrm{O_3}+M
+&& (7)
+\end{align*}
+
+\noindent
+Συνδυάζοντας τις αντιδράσεις της παραγωγικής
+οδού, οι $\mathrm{OH}$, $\mathrm{HO_2}$,
+$\mathrm{NO}$, $\mathrm{NO_2}$ και $\mathrm{O}$
+απλοποιούνται, καθώς παράγονται και
+καταναλώνονται κατά τη διάρκεια του κύκλου.
+Το τρίτο σώμα $M$ επίσης δεν καταναλώνεται.
+
+\[
+\boxed{
+\mathrm{CO}+2\mathrm{O_2}+h\nu
+\longrightarrow
+\mathrm{CO_2}+\mathrm{O_3}
+}
+\]
+
+\noindent
+Για κάθε μόριο $\mathrm{CO}$ που οξειδώνεται
+μέσω της συγκεκριμένης παραγωγικής οδού,
+παράγεται ένα μόριο $\mathrm{CO_2}$ και ένα
+νέο μόριο $\mathrm{O_3}$, χωρίς καθαρή
+κατανάλωση των οικογενειών $\mathrm{HO_x}$
+και $\mathrm{NO_x}$. Η αντίδραση (8) δεν
+συμμετέχει στο άθροισμα της παραγωγικής οδού,
+επειδή αποτελεί ανταγωνιστική οδό
+κατανάλωσης όζοντος.
+
 
 % ==================================================
 \subsubsection*{Τερματισμός της ανακύκλωσης -- Αντίδραση (9)}
