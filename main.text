@@ -2190,29 +2190,211 @@ k_{\mathrm{OH+NO_2}}
 \]
 \lecturefigure{0.76\linewidth}{slide37_methane}{37}{Αλυσίδα οξείδωσης του μεθανίου}
 \paragraph{Ερμηνεία του σχήματος.} Η αλυσίδα οδηγεί από CH$_4$ σε CH$_3$O$_2$, φορμαλδεΰδη (HCHO), CO και τελικά CO$_2$. Η περόξυ ρίζα μπορεί να αντιδράσει είτε με NO, ευνοώντας τον παραγωγικό κύκλο του όζοντος, είτε με HO$_2$, σχηματίζοντας υπεροξείδιο CH$_3$OOH. Η φωτοδιάσπαση του υπεροξειδίου μπορεί να επιστρέψει δραστικές ρίζες, ενώ η εναπόθεση αποτελεί οδό απομάκρυνσης. Η φορμαλδεΰδη είναι σημαντική ενδιάμεση ένωση και πηγή HO$_2$.
-\subsubsection{Γενικευμένος κύκλος NMVOC--NO--NO\texorpdfstring{$_2$}{2}--O\texorpdfstring{$_3$}{3}}
-\slide{38--41}
-Η γενίκευση του μηχανισμού για έναν υδρογονάνθρακα RH παρουσιάζει τον ίδιο βασικό τρόπο παραγωγής νέου όζοντος.
+\subsubsection{Φωτοχημικός κύκλος VOC--NO\texorpdfstring{$_x$}{x}--O\texorpdfstring{$_3$}{3}}
+
+\noindent
+Όπως στον κύκλο του $\mathrm{CO}$, η οξείδωση
+των υδρογονανθράκων από τη ρίζα $\mathrm{OH}$
+μπορεί να οδηγήσει στην παραγωγή όζοντος.
+Η διαφορά είναι ότι αρχικά σχηματίζεται
+μία οργανική περόξυ ρίζα $\mathrm{RO_2}$
+(Alkyl peroxy radical) και στη συνέχεια
+μία ρίζα $\mathrm{HO_2}$.
+
+\vspace{1em}
+\noindent
+\textbf{\small Φωτοχημικός μηχανισμός}
+
+\noindent
+Έστω ένας υδρογονάνθρακας $\mathrm{RH}$.
+Με την αρίθμηση της διαφάνειας 38:
+
 \begin{align*}
-\ch{RH}+\OH+\ch{O_2}&\longrightarrow\ch{RO_2}+\ch{H_2O},\\
-\ch{RO_2}+\NO&\longrightarrow\ch{RO}+\NOtwo,\\
-\ch{RO}+\ch{O_2}&\longrightarrow\ch{R'CHO}+\HOtwo,\\
-\HOtwo+\NO&\longrightarrow\NOtwo+\OH.
+\mathrm{RH}+\mathrm{OH}+\mathrm{O_2}
+&\longrightarrow \mathrm{RO_2}+\mathrm{H_2O}
+&& (1)\\
+\mathrm{RO_2}+\mathrm{NO}+\mathrm{O_2}
+&\longrightarrow \mathrm{NO_2}+\mathrm{R'CHO}+\mathrm{HO_2}
+&& (2)\\
+\mathrm{HO_2}+\mathrm{NO}
+&\longrightarrow \mathrm{NO_2}+\mathrm{OH}
+&& (3)\\
+\mathrm{OH}+\mathrm{NO_2}+M
+&\longrightarrow \mathrm{HNO_3}+M
+&& (4)\\
+\mathrm{HO_2}+\mathrm{HO_2}
+&\longrightarrow \mathrm{H_2O_2}+\mathrm{O_2}
+&& (5)\\
+\mathrm{RO_2}+\mathrm{HO_2}
+&\longrightarrow \mathrm{ROOH}+\mathrm{O_2}
+&& (6)\\
+\mathrm{NO_2}+h\nu+\mathrm{O_2}
+&\longrightarrow \mathrm{NO}+\mathrm{O_3}
+&& (7)\\
+\mathrm{NO}+\mathrm{O_3}
+&\longrightarrow \mathrm{NO_2}+\mathrm{O_2}
+&& (8)
 \end{align*}
-Το $\ch{R'CHO}$ είναι καρβονυλική ένωση στο αντιπροσωπευτικό αυτό σχήμα. Οι δύο παραγόμενες περόξυ ρίζες μετατρέπουν συνολικά δύο NO σε δύο NO$_2$ χωρίς κατανάλωση όζοντος. Με τις αντιδράσεις φωτόλυσης του NO$_2$ και σχηματισμού όζοντος προκύπτουν δύο νέα μόρια O$_3$ ανά ολοκλήρωση της ιδανικής παραγωγικής αλυσίδας. Η OH αναγεννάται.
-\lecturefigure{0.90\linewidth}{slide40_VOC_cycle}{40}{Φωτοχημικός κύκλος VOC--NO$_x$--O$_3$}
-\paragraph{Ερμηνεία του σχήματος.} Ο εσωτερικός κύκλος NO--NO$_2$--O$_3$ δεν παράγει καθαρό όζον. Ο εξωτερικός κύκλος, μέσω της οξείδωσης VOC και των περόξυ ριζών, τροφοδοτεί τον εσωτερικό με NO$_2$ χωρίς να καταναλώνει O$_3$. Η φωτόλυση του NO$_2$ οδηγεί στη δημιουργία νέου O$_3$. Το βέλος NO$_2$ + OH δείχνει την έξοδο από την αλυσίδα.
-\paragraph{Άλλες οδοί.} Ορισμένες οργανικές ενώσεις, όπως τα αλκένια, αντιδρούν και με O$_3$ ή NO$_3$. Άλλες, όπως αλδεΰδες και κετόνες, φωτολύονται. Οι διεργασίες αυτές μπορούν να σχηματίσουν επιπλέον περόξυ ρίζες ή νέες HO$_x$, όμως η πραγματική απόδοση όζοντος εξαρτάται από τη δομή της ένωσης, τις διακλαδώσεις του μηχανισμού και τις συνθήκες.
-\subsubsection{Τερματισμός της αλυσίδας}
-\slide{38,42}
-\begin{align*}
-\OH+\NOtwo+M&\longrightarrow\ch{HNO_3}+M,\\
-\HOtwo+\HOtwo&\longrightarrow\ch{H_2O_2}+\ch{O_2},\\
-\ch{RO_2}+\HOtwo&\longrightarrow\ch{ROOH}+\ch{O_2}.
-\end{align*}
-Σε σχετικά υψηλά NO$_x$ η παραγωγή HNO$_3$ είναι σημαντική καταβόθρα των ενεργών ριζών και NO$_x$. Οργανικά νιτρικά παράγωγα, όπως PAN, μπορούν επίσης να δεσμεύσουν προσωρινά NO$_x$.
-Σε χαμηλά NO$_x$ η έλλειψη NO περιορίζει τις παραγωγικές εκδοχές των αντιδράσεων των περόξυ ριζών. Οι αντιδράσεις μεταξύ ριζών αυξάνουν τη σημασία τους και σχηματίζονται υπεροξείδια.
-Η διάλεξη χρησιμοποιεί ενδεικτικά NO$_x$ μεγαλύτερα των 0.5 ppb και μικρότερα των 0.1 ppb ως παραδείγματα των δύο περιπτώσεων· δεν αποτελούν καθολικά όρια μετάβασης.
+
+\noindent
+Οι αντιδράσεις $(1)$, $(2)$ και $(7)$
+παριστάνουν συνολικά επιμέρους χημικές
+αντιδράσεις. Το $\mathrm{R'CHO}$
+είναι η καρβονυλική ένωση που σχηματίζεται
+στη συγκεκριμένη παραγωγική οδό.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    >=Stealth,
+    every node/.style={font=\small},
+    species/.style={draw=black!60,rounded corners=2mm,
+        minimum width=1.45cm,minimum height=0.8cm,
+        fill=gray!5},
+    product/.style={species,draw=blue!65!black,fill=blue!4},
+    reaction/.style={->,thick},
+    coproduct/.style={->,dashed,blue!70!black,thick}
+]
+\node[species] (oh) at (0,0) {$\mathrm{OH}$};
+\node[species] (ro) at (3.4,0) {$\mathrm{RO_2}$};
+\node[species] (ho) at (6.8,0) {$\mathrm{HO_2}$};
+\node[species] (oh2) at (10.2,0) {$\mathrm{OH}$};
+
+\draw[reaction] (oh) -- node[above=3pt]
+    {$\mathrm{RH+O_2}\ (1)$} (ro);
+\draw[reaction] (ro) -- node[above=3pt]
+    {$\mathrm{NO+O_2}\ (2)$} (ho);
+\draw[reaction] (ho) -- node[above=3pt]
+    {$\mathrm{NO}\ (3)$} (oh2);
+
+\node[product] (n1) at (5.1,-1.35) {$\mathrm{NO_2}$};
+\node[product] (n2) at (8.5,-1.35) {$\mathrm{NO_2}$};
+\draw[coproduct] (5.1,0) -- (n1);
+\draw[coproduct] (8.5,0) -- (n2);
+
+\node[product] (z1) at (5.1,-2.8) {$\mathrm{O_3+NO}$};
+\node[product] (z2) at (8.5,-2.8) {$\mathrm{O_3+NO}$};
+\draw[reaction,blue!70!black] (n1) -- node[right=3pt]
+    {$h\nu,\ \mathrm{O_2}\ (7)$} (z1);
+\draw[reaction,blue!70!black] (n2) -- node[right=3pt]
+    {$h\nu,\ \mathrm{O_2}\ (7)$} (z2);
+\end{tikzpicture}
+\caption{Παραγωγική οδός του κύκλου
+VOC--$\mathrm{NO_x}$--$\mathrm{O_3}$,
+με βάση τις διαφάνειες 38--41.
+Τα διακεκομμένα βέλη υποδεικνύουν
+την ταυτόχρονη παραγωγή $\mathrm{NO_2}$.
+Για λόγους απλότητας δεν παριστάνονται
+όλα τα δευτερεύοντα προϊόντα.}
+\label{fig:VOC_NOx_O3_pathway}
+\end{figure}
+
+\subsubsection*{Ερμηνεία του φωτοχημικού μηχανισμού}
+
+\noindent
+\textbf{\small 1. Οξείδωση του υδρογονάνθρακα}
+
+\noindent
+Η αντίδραση $(1)$ μετατρέπει τη ρίζα
+$\mathrm{OH}$ σε οργανική περόξυ ρίζα
+$\mathrm{RO_2}$, μέσω της οξείδωσης
+του υδρογονάνθρακα παρουσία $\mathrm{O_2}$.
+
+\vspace{1em}
+\noindent
+\textbf{\small 2. Παραγωγή NO$_2$ χωρίς κατανάλωση όζοντος}
+
+\noindent
+Η $\mathrm{RO_2}$ αντιδρά με το $\mathrm{NO}$
+μέσω της $(2)$, σχηματίζοντας το πρώτο μόριο
+$\mathrm{NO_2}$, μία καρβονυλική ένωση
+και μία ρίζα $\mathrm{HO_2}$.
+
+\noindent
+Η παραγόμενη $\mathrm{HO_2}$ αντιδρά
+με ένα δεύτερο μόριο $\mathrm{NO}$
+μέσω της $(3)$. Έτσι παράγεται το δεύτερο
+μόριο $\mathrm{NO_2}$ και αναγεννάται η
+ρίζα $\mathrm{OH}$.
+
+\vspace{1em}
+\noindent
+\textbf{\small 3. Καθαρή παραγωγή όζοντος}
+
+\noindent
+Τα δύο μόρια $\mathrm{NO_2}$ μπορούν
+να φωτολυθούν και να σχηματίσουν
+δύο νέα μόρια όζοντος μέσω της $(7)$:
+
+\[
+2\mathrm{NO_2}+2h\nu+2\mathrm{O_2}
+\longrightarrow
+2\mathrm{NO}+\textcolor{blue}{2\mathrm{O_3}}
+\]
+
+\noindent
+Επομένως, σε αντίθεση με τον κύκλο του
+$\mathrm{CO}$, όπου η $\mathrm{HO_2}$
+παράγει ένα μόριο $\mathrm{NO_2}$,
+στον συγκεκριμένο κύκλο οι $\mathrm{RO_2}$
+και $\mathrm{HO_2}$ παράγουν συνολικά δύο.
+Η $\mathrm{OH}$ και το $\mathrm{NO}$
+αναγεννώνται.
+
+\noindent
+Οι αντιδράσεις $(7)$ και $(8)$ εξακολουθούν
+να αποτελούν μηδενικό κύκλο ως προς το
+όζον. Η καθαρή παραγωγή οφείλεται στις
+εναλλακτικές οδούς $(2)$ και $(3)$.
+
+\vspace{1em}
+\noindent
+Εκτός από την αντίδραση με την $\mathrm{OH}$,
+ορισμένες οργανικές ενώσεις, όπως τα
+αλκένια, αντιδρούν και με $\mathrm{O_3}$
+ή $\mathrm{NO_3}$. Η φωτόλυση αλδεϋδών
+και κετονών μπορεί επίσης να τροφοδοτήσει
+το σύστημα με ρίζες.
+
+\subsubsection*{Ανταγωνιστικές αντιδράσεις και τερματισμός}
+
+\noindent
+Όπως στον κύκλο του $\mathrm{CO}$,
+η εξέλιξη του μηχανισμού εξαρτάται
+από τις συγκεντρώσεις των $\mathrm{NO_x}$
+και των οργανικών ενώσεων.
+
+\begin{itemize}
+    \item Χαμηλές συγκεντρώσεις $\mathrm{NO_x}$:
+    η μικρή διαθεσιμότητα $\mathrm{NO}$
+    ευνοεί τις αντιδράσεις $(5)$ και $(6)$.
+    Σχηματίζονται τα υπεροξείδια
+    $\mathrm{H_2O_2}$ και $\mathrm{ROOH}$,
+    περιορίζοντας την ανακύκλωση των ριζών.
+
+    \item Υψηλές συγκεντρώσεις $\mathrm{NO_x}$:
+    η αντίδραση $(4)$ γίνεται σημαντική,
+    απομακρύνοντας την $\mathrm{OH}$ και το
+    $\mathrm{NO_2}$ μέσω του σχηματισμού
+    $\mathrm{HNO_3}$.
+\end{itemize}
+
+\noindent
+Τα $\mathrm{NO_x}$ μπορούν επίσης να
+δεσμευτούν προσωρινά σε οργανικά
+νιτρικά παράγωγα, όπως το PAN.
+Η διαφάνεια 42 αναφέρει ενδεικτικά
+χαμηλά επίπεδα κάτω από $0.1\,\mathrm{ppb}$
+και υψηλά πάνω από $0.5\,\mathrm{ppb}$,
+χωρίς αυτά να αποτελούν καθολικά όρια.
+
+\vspace{1em}
+\noindent
+Συνεπώς, τα δύο νέα μόρια όζοντος
+αφορούν την ολοκλήρωση της συγκεκριμένης
+παραγωγικής οδού, και όχι όλες τις
+αντιδράσεις των VOC.
+
 \subsubsection{Ημερήσια εξέλιξη O\texorpdfstring{$_3$}{3}, NO, NO\texorpdfstring{$_2$}{2} και OH}
 \slide{43}
 \lecturefigure{\linewidth}{slide43_diurnal_species}{43}{Χρονική εξέλιξη των τεσσάρων βασικών ενώσεων}
