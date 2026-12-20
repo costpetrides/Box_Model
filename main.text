@@ -1545,185 +1545,325 @@ $(9)$ & Τερματισμός της ανακύκλωσης\\
 \end{center}
 
 
-\subsubsection*{Σύνδεση των οικογενειών HOx και NOx}
+
+
+
+\subsubsection*{Πηγές HO\texorpdfstring{$_x$}{x}
+κατά τη διάρκεια της ημέρας}
+
+\noindent
+Οι ρίζες $\mathrm{OH}$ και $\mathrm{HO_2}$
+έχουν μικρό χρόνο ζωής, επομένως η παρουσία
+τους στην τροπόσφαιρα προϋποθέτει τη συνεχή
+παραγωγή και ανακύκλωσή τους.
+
+
+% ==================================================
+\subsubsection*{Πηγές της ρίζας OH}
 % ==================================================
 
 \noindent
-Οι αντιδράσεις $(6)$, $(7)$ και $(8)$
-αποτελούν τον μηδενικό φωτοχημικό κύκλο
-του όζοντος που μελετήσαμε προηγουμένως.
-
-\noindent
-Η νέα οδός που εισάγεται μέσω της
-αντίδρασης $(2)$ επιτρέπει τον σχηματισμό
-$\mathrm{NO_2}$ χωρίς την κατανάλωση
-ενός μορίου $\mathrm{O_3}$.
-
-\[
-\underbrace{\mathrm{NO}+\mathrm{O_3}
-\longrightarrow\mathrm{NO_2}+\mathrm{O_2}}_
-{\text{Κατανάλωση όζοντος}}
-\qquad (8)
-\]
-
-\[
-\underbrace{\mathrm{NO}+\mathrm{HO_2}
-\longrightarrow\mathrm{NO_2}+\mathrm{OH}}_
-{\text{Χωρίς κατανάλωση όζοντος}}
-\qquad (2)
-\]
-
-\noindent
-Το $\mathrm{NO_2}$ της αντίδρασης $(2)$
-μπορεί στη συνέχεια να φωτολυθεί μέσω της
-$(6)$ και να οδηγήσει στον σχηματισμό όζοντος
-μέσω της $(7)$.
-
-\noindent
-Η αντίδραση $(8)$ συνεχίζει να πραγματοποιείται,
-αλλά η παρουσία $\mathrm{HO_2}$ επιτρέπει
-μία επιπλέον οδό παραγωγής $\mathrm{NO_2}$.
-
-\vspace{0.5em}
-\noindent
-\textbf{\small Πώς παράγεται τελικά νέο όζον;}
+\textbf{\small 1. Φωτόλυση του όζοντος ($\mathrm{O_3}$)}
 
 \begin{align*}
-\mathrm{CO}+\mathrm{OH}+\mathrm{O_2}
-&\longrightarrow\mathrm{CO_2}+\mathrm{HO_2}
-&& (1)\\
-\mathrm{HO_2}+\mathrm{NO}
-&\longrightarrow\mathrm{NO_2}+\mathrm{OH}
-&& (2)\\
-\mathrm{NO_2}+h\nu
-&\longrightarrow\mathrm{NO}+\mathrm{O}
-&& (6)\\
-\mathrm{O}+\mathrm{O_2}+M
-&\longrightarrow\mathrm{O_3}+M
-&& (7)
+\mathrm{O_3}+h\nu
+&\longrightarrow
+\mathrm{O_2}+\mathrm{O}(^1\mathrm{D})\\
+\mathrm{O}(^1\mathrm{D})+\mathrm{H_2O}
+&\longrightarrow 2\mathrm{OH}
 \end{align*}
 
 \noindent
-Συνδυάζοντας τις αντιδράσεις της παραγωγικής
-οδού, οι $\mathrm{OH}$, $\mathrm{HO_2}$,
-$\mathrm{NO}$, $\mathrm{NO_2}$ και $\mathrm{O}$
-απλοποιούνται, καθώς παράγονται και
-καταναλώνονται κατά τη διάρκεια του κύκλου.
-Το τρίτο σώμα $M$ επίσης δεν καταναλώνεται.
+Αποτελεί σημαντική πηγή $\mathrm{OH}$ τόσο
+σε καθαρές όσο και σε ρυπασμένες περιοχές.
+Η παραγωγή της εξαρτάται από τη συγκέντρωση
+του όζοντος, τους υδρατμούς και τη διαθέσιμη
+ηλιακή ακτινοβολία.
+
+
+\vspace{1em}
+\noindent
+\textbf{\small 2. Φωτόλυση του νιτρώδους οξέος
+($\mathrm{HONO}$)}
 
 \[
-\boxed{
-\mathrm{CO}+2\mathrm{O_2}+h\nu
+\mathrm{HONO}+h\nu
 \longrightarrow
-\mathrm{CO_2}+\mathrm{O_3}
-}
+\mathrm{OH}+\mathrm{NO}
 \]
 
 \noindent
-Για κάθε μόριο $\mathrm{CO}$ που οξειδώνεται
-μέσω της συγκεκριμένης παραγωγικής οδού,
-παράγεται ένα μόριο $\mathrm{CO_2}$ και ένα
-νέο μόριο $\mathrm{O_3}$, χωρίς καθαρή
-κατανάλωση των οικογενειών $\mathrm{HO_x}$
-και $\mathrm{NO_x}$. Η αντίδραση (8) δεν
-συμμετέχει στο άθροισμα της παραγωγικής οδού,
-επειδή αποτελεί ανταγωνιστική οδό
-κατανάλωσης όζοντος.
+Αποτελεί σημαντική πηγή $\mathrm{OH}$ σε
+ρυπασμένες περιοχές, ιδιαίτερα κατά τις
+πρώτες πρωινές ώρες, λόγω της συσσώρευσης
+του $\mathrm{HONO}$ κατά τη διάρκεια της νύχτας.
+
+
+\vspace{1em}
+\noindent
+\textbf{\small 3. Φωτόλυση του υπεροξειδίου
+του υδρογόνου ($\mathrm{H_2O_2}$)}
+
+\[
+\mathrm{H_2O_2}+h\nu
+\longrightarrow 2\mathrm{OH}
+\]
+
+\noindent
+Όπως εξετάσαμε στον κύκλο της οικογένειας
+$\mathrm{HO_x}$, το $\mathrm{H_2O_2}$
+αποτελεί προσωρινή δεξαμενή ριζών.
+Μέσω της φωτόλυσής του επιστρέφουν δύο
+ρίζες $\mathrm{OH}$ στην οικογένεια.
+
+
+\vspace{1em}
+\noindent
+\textbf{\small 4. Αντίδραση της HO$_2$ με το NO}
+
+\[
+\mathrm{HO_2}+\mathrm{NO}
+\longrightarrow
+\mathrm{NO_2}+\mathrm{OH}
+\]
+
+\noindent
+Η αντίδραση αυτή αποτελεί πηγή
+$\mathrm{OH}$, αλλά όχι πηγή νέων ριζών
+για τη συνολική οικογένεια $\mathrm{HO_x}$,
+καθώς μία ήδη υπάρχουσα ρίζα
+$\mathrm{HO_2}$ μετατρέπεται σε $\mathrm{OH}$.
 
 
 % ==================================================
-\subsubsection*{Τερματισμός της ανακύκλωσης -- Αντίδραση (9)}
+\subsubsection*{Πηγές της ρίζας HO$_2$}
 % ==================================================
 
 \noindent
-Μία από τις σημαντικότερες καταληκτικές
-αντιδράσεις του μηχανισμού είναι ο σχηματισμός
-νιτρικού οξέος:
+\textbf{\small 1. Φωτόλυση αλδεϋδών}
+
+\noindent
+Χαρακτηριστικό παράδειγμα αποτελεί η
+φωτόλυση της φορμαλδεΰδης ($\mathrm{HCHO}$).
 
 \[
+\mathrm{HCHO}+h\nu+2\mathrm{O_2}
+\longrightarrow
+2\mathrm{HO_2}+\mathrm{CO}
+\]
+
+\vspace{1em}
+\noindent
+\textbf{\small 2. Αντίδραση αλκοξυ-ριζών
+με το μοριακό οξυγόνο}
+
+\[
+\mathrm{RCH_2O}+\mathrm{O_2}
+\longrightarrow
+\mathrm{RCHO}+\mathrm{HO_2}
+\]
+
+
+
+
+\newpage
+\subsubsection{Οικογένεια NO\texorpdfstring{$_x$}{x}}
+
+\noindent
+Η οικογένεια $\mathrm{NO_x}$ περιλαμβάνει
+το μονοξείδιο του αζώτου ($\mathrm{NO}$)
+και το διοξείδιο του αζώτου ($\mathrm{NO_2}$):
+
+\[
+[\mathrm{NO_x}]
+=
+[\mathrm{NO}]+[\mathrm{NO_2}].
+\]
+
+\noindent
+Οι σημαντικότερες αντιδράσεις της οικογένειας
+$\mathrm{NO_x}$ κατά την οξείδωση του
+$\mathrm{CO}$ είναι:
+
+\begin{align*}
+\mathrm{HO_2}+\mathrm{NO}
+&\longrightarrow \mathrm{NO_2}+\mathrm{OH}
+&& (2)\\
+\mathrm{NO_2}+h\nu
+&\longrightarrow \mathrm{NO}+\mathrm{O}
+&& (6)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\longrightarrow \mathrm{O_3}+M
+&& (7)\\
+\mathrm{NO}+\mathrm{O_3}
+&\longrightarrow \mathrm{NO_2}+\mathrm{O_2}
+&& (8)\\
 \mathrm{OH}+\mathrm{NO_2}+M
+&\longrightarrow \mathrm{HNO_3}+M
+&& (9)
+\end{align*}
+
+
+\begin{figure}[h] 
+    \centering
+    \includegraphics[width=0.7\linewidth]{Annotated NOx reaction pathway diagram.png}
+    \caption{Οικογένεια $\mathrm{NO_x}$ κατά
+    την οξείδωση του $\mathrm{CO}$}
+    \label{fig:placeholder}
+\end{figure}
+
+
+
+
+
+\subsubsection*{Ερμηνεία του φωτοχημικού μηχανισμού}
+
+\noindent
+\textbf{\small 1. Μετατροπή του NO σε NO$_2$}
+
+\vspace{0.5em}
+
+\noindent
+Το $\mathrm{NO}$ μπορεί να μετατραπεί σε
+$\mathrm{NO_2}$ μέσω δύο ανταγωνιστικών
+αντιδράσεων:
+
+\begin{align*}
+\mathrm{NO}+\textcolor{red}{\mathrm{O_3}}
+&\longrightarrow \mathrm{NO_2}+\mathrm{O_2}
+&& (8)\\
+\mathrm{NO}+\textcolor{blue}{\mathrm{HO_2}}
+&\longrightarrow \mathrm{NO_2}+\mathrm{OH}
+&& (2)
+\end{align*}
+
+\begin{itemize}
+    \item Μέσω της αντίδρασης $(8)$,
+    καταναλώνεται ένα μόριο όζοντος
+    για την παραγωγή ενός μορίου $\mathrm{NO_2}$.
+
+    \item Μέσω της αντίδρασης $(2)$,
+    παράγεται $\mathrm{NO_2}$ χωρίς
+    κατανάλωση όζοντος.
+\end{itemize}
+
+\vspace{1em}
+
+\noindent
+\textbf{\small 2. Ανακύκλωση NO -- NO$_2$
+και παραγωγή όζοντος}
+
+\vspace{0.5em}
+
+\noindent
+Το παραγόμενο $\mathrm{NO_2}$ φωτολύεται
+μέσω της αντίδρασης $(6)$, αναγεννώντας
+το $\mathrm{NO}$ και παράγοντας ατομικό
+οξυγόνο, το οποίο μέσω της $(7)$
+σχηματίζει όζον.
+
+\begin{align*}
+\mathrm{NO_2}+h\nu
+&\longrightarrow \mathrm{NO}+\mathrm{O}
+&& (6)\\
+\mathrm{O}+\mathrm{O_2}+M
+&\longrightarrow \textcolor{blue}{\mathrm{O_3}}+M
+&& (7)
+\end{align*}
+
+\begin{itemize}
+    \item Οι αντιδράσεις $(8)$, $(6)$ και $(7)$
+    αποτελούν μηδενικό κύκλο ως προς το όζον.
+
+    \item Οι αντιδράσεις $(2)$, $(6)$ και $(7)$
+    οδηγούν στην παραγωγή ενός νέου μορίου
+    όζοντος, χωρίς προηγούμενη κατανάλωσή του.
+\end{itemize}
+
+\noindent
+Και στις δύο περιπτώσεις το $\mathrm{NO}$
+αναγεννάται, επομένως δεν υπάρχει καθαρή
+κατανάλωση της οικογένειας $\mathrm{NO_x}$.
+
+\vspace{1em}
+
+\noindent
+\textbf{\small 3. Απομάκρυνση NO$_x$}
+
+\vspace{0.5em}
+
+\noindent
+Το $\mathrm{NO_2}$ μπορεί επίσης να
+αντιδράσει με τη ρίζα $\mathrm{OH}$:
+
+\[
+\mathrm{NO_2}+\mathrm{OH}+M
 \longrightarrow
 \mathrm{HNO_3}+M
 \qquad (9)
 \]
 
-\begin{itemize}
-    \item Απομακρύνεται μία ρίζα $\mathrm{OH}$
-    από την οικογένεια $\mathrm{HO_x}$.
+\noindent
+Μέσω της αντίδρασης $(9)$ απομακρύνεται
+ένα μόριο $\mathrm{NO_2}$ από την οικογένεια
+$\mathrm{NO_x}$ και μία ρίζα $\mathrm{OH}$
+από την οικογένεια $\mathrm{HO_x}$,
+περιορίζοντας την ανακύκλωση και την
+παραγωγή όζοντος.
 
-    \item Απομακρύνεται ένα μόριο $\mathrm{NO_2}$
-    από την οικογένεια $\mathrm{NO_x}$.
 
-    \item Περιορίζεται η ανακύκλωση
-    των δύο οικογενειών και, συνεπώς,
-    η δυνατότητα φωτοχημικής παραγωγής όζοντος.
-\end{itemize}
-
-\lecturefigure{\linewidth}{slide32_HOx_NOx_cycles}{32}
-{Οι οικογένειες $\mathrm{HO_x}$ και $\mathrm{NO_x}$
-και η σύνδεσή τους κατά την οξείδωση του $\mathrm{CO}$.}
+\subsubsection*{Ρυθμός καθαρής παραγωγής όζοντος}
 
 \noindent
-Συνοψίζοντας, οι αντιδράσεις του μηχανισμού
-επηρεάζουν την ενεργή οικογένεια $\mathrm{HO_x}$
-ως εξής:
-
-\begin{center}
-\renewcommand{\arraystretch}{1.35}
-\begin{tabular}{clc}
-\toprule
-Αντίδραση & Διεργασία & $\Delta N_{\mathrm{HO_x}}$\\
-\midrule
-$(1)$ & Ανακύκλωση $\mathrm{OH}\rightarrow\mathrm{HO_2}$ & $0$\\
-$(2)$ & Ανακύκλωση $\mathrm{HO_2}\rightarrow\mathrm{OH}$ & $0$\\
-$(3)$ & Σχηματισμός $\mathrm{H_2O_2}$ & $-2$\\
-$(4)$ & Φωτόλυση $\mathrm{H_2O_2}$ & $+2$\\
-$(5)$ & Ανακύκλωση $\mathrm{OH}\rightarrow\mathrm{HO_2}$ & $0$\\
-$(6)$--$(8)$ & Κύκλος $\mathrm{NO}$--$\mathrm{NO_2}$--$\mathrm{O_3}$ & $0$\\
-$(9)$ & Σχηματισμός $\mathrm{HNO_3}$ & $-1$\\
-\bottomrule
-\end{tabular}
-\end{center}
+Στο απλουστευμένο σύστημα
+$\mathrm{CO}$--$\mathrm{NO_x}$, κάθε αντίδραση
+της $\mathrm{HO_2}$ με το $\mathrm{NO}$
+οδηγεί, μέσω των αντιδράσεων $(6)$ και $(7)$,
+στην παραγωγή ενός νέου μορίου όζοντος.
 
 \noindent
-Η $\Delta N_{\mathrm{HO_x}}$ δηλώνει τη μεταβολή
-του αριθμού των ενεργών ριζών ανά αντίδραση.
-Η φωτοχημεία του όζοντος συνδέεται επομένως
-με την παραγωγή, την ανακύκλωση και την
-απομάκρυνση των ριζών $\mathrm{HO_x}$.
+Επομένως, υπό φωτοστατικές συνθήκες,
+ο ρυθμός καθαρής φωτοχημικής παραγωγής
+όζοντος του συγκεκριμένου κύκλου είναι:
 
-\subsubsection{Πηγές HO\texorpdfstring{$_x$}{x} κατά τη διάρκεια της ημέρας}
-\slide{29--30}
-Εκτός από τη φωτόλυση του όζοντος, οι κυριότερες πρόσθετες πηγές των ριζών είναι:
-\begin{align*}
-\ch{HONO}+h\nu&\longrightarrow\OH+\NO,\\
-\ch{H_2O_2}+h\nu&\longrightarrow2\OH,\\
-\ch{HCHO}+h\nu+2\ch{O_2}&\longrightarrow 2\HOtwo+\CO,\\
-\ch{RCH_2O}+\ch{O_2}&\longrightarrow\ch{RCHO}+\HOtwo.
-\end{align*}
-Η τελευταία αντίδραση είναι παράδειγμα παραγωγής HO$_2$ από αλκοξύ ρίζες. Η αντίδραση HO$_2$ με NO είναι πηγή OH αλλά όχι πρωτογενής πηγή της συνολικής οικογένειας HO$_x$, επειδή μετατρέπει μία ήδη υπάρχουσα ρίζα σε άλλη.
-\lecturefigure{0.70\linewidth}{slide30_HOx_sources}{30}{Ρυθμοί παραγωγής ριζών OH και HO$_2$ από HONO, HCHO και O$_3$ σε αστική αέρια μάζα}
-\paragraph{Ερμηνεία της γραφικής.} Ο οριζόντιος άξονας είναι η τοπική ώρα (PST) και ο κατακόρυφος ο ρυθμός παραγωγής ριζών. Οι καμπύλες παριστάνουν διαφορετικές πηγές, όχι συγκεντρώσεις των αντίστοιχων αερίων.
-\begin{itemize}
-\item Πρώτες πρωινές ώρες: η HONO που συσσωρεύτηκε τη νύχτα φωτολύεται γρήγορα με την ανατολή του ήλιου, προκαλώντας απότομο πρωινό μέγιστο.
-\item Μέσες πρωινές ώρες: η φωτόλυση φορμαλδεΰδης (HCHO) συνεισφέρει στην παραγωγή HO$_2$ και εμφανίζει ευρύτερο μέγιστο.
-\item Μεσημεριανές και μεταμεσημεριανές ώρες: η αυξημένη ακτινοβολία και οι υψηλότερες συγκεντρώσεις όζοντος ευνοούν την πηγή OH μέσω της φωτόλυσης του O$_3$.
-\end{itemize}
-Τα ακριβή μέγιστα και η σχετική συνεισφορά των πηγών εξαρτώνται από την αέρια μάζα.
-\subsubsection{Καθαρή παραγωγή όζοντος}
-\slide{31--32}
-Η αντίδραση (2) μετατρέπει το NO σε NO$_2$ χωρίς κατανάλωση O$_3$. Το NO$_2$ στη συνέχεια φωτολύεται και σχηματίζεται όζον. Από τις (1), (2), (6), (7) προκύπτει η συνολική αντίδραση:
 \[
-\boxed{\CO+2\ch{O_2}+h\nu\longrightarrow\ch{CO_2}+\Othree}.
+r_{\mathrm{O_3}}
+=
+k_{\mathrm{HO_2+NO}}
+[\mathrm{HO_2}][\mathrm{NO}]
 \]
-Οι OH, HO$_2$ και NO αναγεννώνται στον κύκλο. Για κάθε CO που οξειδώνεται από την παραγωγική οδό σχηματίζεται ένα νέο μόριο όζοντος.
-\[
-\boxed{P_{\Othree}=k_{\HOtwo+\NO}[\HOtwo][\NO]}.
-\]
-Η εξίσωση περιγράφει την καθαρή φωτοχημική παραγωγή στον συγκεκριμένο απλουστευμένο κύκλο, αφού αφαιρεθεί η εσωτερική ανακύκλωση NO--NO$_2$--O$_3$. Δεν περιλαμβάνει άλλες απώλειες O$_3$, εναπόθεση ή μεταφορά, επομένως δεν ισούται κατ' ανάγκη με τη χρονική μεταβολή της συγκέντρωσής του στην πραγματική ατμόσφαιρα.
-\begin{keypoint}
-Η βασική διαφορά σε σχέση με τον μηδενικό κύκλο είναι η αντίδραση HO$_2$ + NO. Το NO$_2$ μπορεί πλέον να παραχθεί χωρίς να θυσιαστεί ένα προϋπάρχον μόριο όζοντος.
-\end{keypoint}
+
+\noindent
+Η παραγωγή όζοντος εξαρτάται επομένως
+από τη διαθεσιμότητα της $\mathrm{HO_2}$
+και του $\mathrm{NO}$.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\newpage
+
+
 
 \subsubsection{Χαμηλές συγκεντρώσεις NO\texorpdfstring{$_x$}{x}}
 \slide{33,35}
@@ -1994,9 +2134,3 @@ VOC/NO$_x$ & Υψηλός & Χαμηλός\\
 \item Seinfeld, J. H. και Pandis, S. N. (2006). \textit{Atmospheric Chemistry and Physics: From Air Pollution to Climate Change}, 2η έκδοση.
 \item Finlayson-Pitts, B. J. και Pitts, J. N., Jr. (2000). \textit{Chemistry of the Upper and Lower Atmosphere: Theory, Experiments, and Applications}.
 \end{itemize}
-
-
-
-
-
-\end{document}
