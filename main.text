@@ -1787,6 +1787,7 @@ $\mathrm{NO_2}$ μέσω δύο ανταγωνιστικών
 
 \vspace{1em}
 
+\vspace{1em}
 \noindent
 \textbf{\small 3. Απομάκρυνση NO$_x$}
 
@@ -1812,31 +1813,119 @@ $\mathrm{NO_x}$ και μία ρίζα $\mathrm{OH}$
 παραγωγή όζοντος.
 
 
-\subsubsection*{Ρυθμός καθαρής παραγωγής όζοντος}
+
+
+\vspace{1em}
+\noindent
+\subsubsection{Ρυθμός καθαρής παραγωγής όζοντος}
 
 \noindent
-Στο απλουστευμένο σύστημα
-$\mathrm{CO}$--$\mathrm{NO_x}$, κάθε αντίδραση
-της $\mathrm{HO_2}$ με το $\mathrm{NO}$
-οδηγεί, μέσω των αντιδράσεων $(6)$ και $(7)$,
-στην παραγωγή ενός νέου μορίου όζοντος.
+Όπως εξετάσαμε στις οικογένειες
+$\mathrm{HO_x}$ και $\mathrm{NO_x}$,
+η καθαρή παραγωγή όζοντος οφείλεται
+στην αντίδραση $(2)$:
 
+\[
+\mathrm{HO_2}+\mathrm{NO}
+\longrightarrow
+\mathrm{NO_2}+\mathrm{OH}
+\qquad (2)
+\]
+
+\vspace{1em}
 \noindent
-Επομένως, υπό φωτοστατικές συνθήκες,
-ο ρυθμός καθαρής φωτοχημικής παραγωγής
-όζοντος του συγκεκριμένου κύκλου είναι:
+Μέσω της αντίδρασης αυτής παράγεται
+$\mathrm{NO_2}$ χωρίς κατανάλωση όζοντος.
+Στη συνέχεια, μέσω των αντιδράσεων
+$(6)$ και $(7)$, σχηματίζεται ένα νέο
+μόριο όζοντος.
 
 \[
 r_{\mathrm{O_3}}
+\simeq r_2
 =
 k_{\mathrm{HO_2+NO}}
 [\mathrm{HO_2}][\mathrm{NO}]
 \]
 
+\vspace{1em}
 \noindent
 Η παραγωγή όζοντος εξαρτάται επομένως
 από τη διαθεσιμότητα της $\mathrm{HO_2}$
 και του $\mathrm{NO}$.
+Η συγκέντρωση όμως της $\mathrm{HO_2}$
+εξαρτάται από τα επίπεδα των $\mathrm{NO_x}$.
+
+
+
+
+
+
+\newpage
+\subsubsection*{1. Χαμηλές συγκεντρώσεις NO$_x$
+(Low NO$_x$ limit)}
+
+\noindent
+Σε χαμηλές συγκεντρώσεις $\mathrm{NO_x}$,
+οι ρίζες
+$\mathrm{HO_2}$ αντιδρούν ευκολότερα
+μεταξύ τους παρά με το $\mathrm{NO}$.
+
+\begin{align*}
+\textcolor{red}{\mathrm{HO_2}+\mathrm{NO}}
+&\textcolor{red}{\longrightarrow \mathrm{NO_2}+\mathrm{OH}}
+&& (2)\\
+\textcolor{green!50!black}{\mathrm{HO_2}+\mathrm{HO_2}
+}&\textcolor{green!50!black}{\longrightarrow \mathrm{H_2O_2}+\mathrm{O_2}}
+&& (3)
+\end{align*}
+
+
+\vspace{1em}
+\noindent
+Στο συγκεκριμένο καθεστώς,
+η αντίδραση $(3)$ αποτελεί την
+κυριότερη καταβόθρα της οικογένειας
+$\mathrm{HO_x}$.
+
+\vspace{1em}
+
+\[
+r_{\mathrm{O_3}}
+\simeq
+k_{\mathrm{HO_2+NO}}
+\sqrt{
+\frac{P_{\mathrm{HO_x}}}
+{2k_{\mathrm{HO_2+HO_2}}}
+}
+[\mathrm{NO}]
+\]
+
+\vspace{1em}
+\noindent
+Η παραγωγή όζοντος είναι ανάλογη, 
+\begin{itemize}
+
+    \item Tης συγκέντρωσης του $\mathrm{NO}$.  Η αύξηση του $\mathrm{NO}$ ευνοεί
+    την αντίδραση $(2)$.
+
+    \item Της τετραγωνικής ρίζας
+    του ρυθμού παραγωγής των ριζών
+    $\mathrm{HO_x}$.
+
+    \item Δεν έχει άμεση εξάρτηση από τη
+    συγκέντρωση του $\mathrm{CO}$.
+
+\end{itemize}
+
+
+\vspace{1em}
+\noindent
+\noindent
+Στις χαμηλές συγκεντρώσεις
+$\mathrm{NO_x}$  καθοριστικός 
+παράγοντας  είναι η διαθέσιμη ποσότητα
+$\mathrm{NO}$.
 
 
 
@@ -1846,15 +1935,69 @@ k_{\mathrm{HO_2+NO}}
 
 
 
+\subsubsection*{2. Υψηλές συγκεντρώσεις NO$_x$
+(High NO$_x$ limit)}
+
+\noindent
+Σε υψηλές συγκεντρώσεις $\mathrm{NO_x}$,
+η αντίδραση της $\mathrm{OH}$ με το
+$\mathrm{NO_2}$ γίνεται σημαντική.
+
+\begin{align*}
+\textcolor{green!50!black}{\mathrm{OH}+\mathrm{NO_2}+M}
+&\textcolor{green!50!black}{\longrightarrow \mathrm{HNO_3}+M}
+&& (9)
+\end{align*}
+
+\noindent
+Στο συγκεκριμένο οριακό καθεστώς,
+η αντίδραση $(9)$ αποτελεί την κυριότερη
+καταβόθρα της οικογένειας $\mathrm{HO_x}$.
 
 
+\[
+r_{\mathrm{O_3}}
+\simeq
+\frac{
+k_{\mathrm{CO+OH}}
+[\mathrm{CO}]
+P_{\mathrm{HO_x}}
+}{
+k_{\mathrm{OH+NO_2}}
+[\mathrm{NO_2}]
+}
+\]
+
+\vspace{1em}
+\noindent
+Η παραγωγή όζοντος είναι ανάλογη, 
+\begin{itemize}
+
+    \item Της συγκέντρωσης του
+    $\mathrm{CO}$. Ευνοεί
+    την παραγωγή $\mathrm{HO_2}$
+    μέσω της αντίδρασης $(1)$.
+
+    \item Του ρυθμού παραγωγής
+    των ριζών $\mathrm{HO_x}$.
 
 
+    \item Μειώνεται
+    με την αύξηση της συγκέντρωσης
+    του $\mathrm{NO_2}$. Ευνοεί την αντίδραση $(9)$,
+    περιορίζοντας τη διαθέσιμη
+    $\mathrm{OH}$ για την οξείδωση
+    του $\mathrm{CO}$.
 
+\end{itemize}
 
-
-
-
+\vspace{1em}
+\noindent
+Στις υψηλές συγκεντρώσεις
+$\mathrm{NO_x}$, η παραγωγή όζοντος
+ρυθμίζεται κυρίως από την αντίδραση
+του $\mathrm{CO}$ με τη ρίζα
+$\mathrm{OH}$.
 
 
 
@@ -1865,84 +2008,166 @@ k_{\mathrm{HO_2+NO}}
 
 
 
-\subsubsection{Χαμηλές συγκεντρώσεις NO\texorpdfstring{$_x$}{x}}
-\slide{33,35}
-Η παραγωγή της οικογένειας HO$_x$ (ρυθμός $P_{\HOx}$) αντισταθμίζεται, στο απλουστευμένο ισοζύγιο της διάλεξης, από δύο βασικές καταβόθρες:
-\[
-P_{\HOx}\simeq2k_{\HOtwo+\HOtwo}[\HOtwo]^2
-+k_{\OH+\NOtwo}[\OH][\NOtwo].
-\]
-Ο πρώτος όρος αφαιρεί δύο ρίζες ανά αντίδραση, ενώ ο δεύτερος μία OH. Ο συντελεστής $k_{\OH+\NOtwo}$ θεωρείται εδώ αποτελεσματικός συντελεστής που ενσωματώνει την επίδραση του τρίτου σώματος για δεδομένη πίεση.
 
-Όταν το NO είναι λιγοστό, οι ρίζες HO$_2$ δυσκολεύονται να βρουν NO και αντιδρούν μεταξύ τους. Η παραγωγή υπεροξειδίου γίνεται η κυρίαρχη καταβόθρα HO$_x$. Συνεπώς:
-\[
-[\HOtwo]\simeq\left(\frac{P_{\HOx}}{2k_{\HOtwo+\HOtwo}}\right)^{1/2},
-\]
-\[
-\boxed{P_{\Othree}\simeq k_{\HOtwo+\NO}
-\left(\frac{P_{\HOx}}{2k_{\HOtwo+\HOtwo}}\right)^{1/2}[\NO]}.
-\]
-\paragraph{Φυσική ερμηνεία.}
-\begin{itemize}
-\item $P_{\Othree}\propto[\NO]$: το περιοριστικό συστατικό είναι το NO. Η αύξησή του ενισχύει τη μετατροπή HO$_2$ σε OH και την παραγωγή νέου όζοντος.
-\item $P_{\Othree}\propto\sqrt{P_{\HOx}}$: η αυξημένη πηγή ριζών αυξάνει την παραγωγή, αλλά η τετραγωνική καταβόθρα HO$_2$ περιορίζει την αύξηση.
-\item Δεν υπάρχει ρητή εξάρτηση από $[\CO]$ στο συγκεκριμένο οριακό καθεστώς, για σταθερή πηγή ριζών και ικανή διαθέσιμη ποσότητα CO.
-\end{itemize}
-\subsubsection{Υψηλές συγκεντρώσεις NO\texorpdfstring{$_x$}{x}}
-\slide{34--35}
-Όταν το NO$_2$ βρίσκεται σε υψηλές συγκεντρώσεις, η αντίδραση OH + NO$_2$ οδηγεί στην παραγωγή HNO$_3$ και κυριαρχεί ως καταβόθρα HO$_x$. Έτσι:
-\[
-[\OH]\simeq\frac{P_{\HOx}}{k_{\OH+\NOtwo}[\NOtwo]}.
-\]
-Η γρήγορη ανακύκλωση OH--HO$_2$ δίνει
-\[
-k_{\CO+\OH}[\CO][\OH]\simeq k_{\HOtwo+\NO}[\HOtwo][\NO].
-\]
-Άρα
-\[
-\boxed{P_{\Othree}\simeq\frac{k_{\CO+\OH}[\CO]P_{\HOx}}{k_{\OH+\NOtwo}[\NOtwo]}}.
-\]
-\paragraph{Φυσική ερμηνεία.}
-\begin{itemize}
-\item Η αύξηση CO ενισχύει την παραγωγική οδό της OH προς HO$_2$.
-\item Η αύξηση της πρωτογενούς πηγής ριζών αυξάνει την παραγωγή όζοντος.
-\item Η αύξηση NO$_2$ ενισχύει την ανταγωνιστική καταβόθρα HNO$_3$, περιορίζει την ανακύκλωση OH--HO$_2$ και μειώνει την παραγωγή όζοντος.
-\end{itemize}
-Η αντίδραση (9) μπορεί να είναι μικρή έναντι των γρήγορων αντιδράσεων ανακύκλωσης, αλλά παραμένει κυρίαρχη στο συνολικό ισοζύγιο απωλειών HO$_x$ του ορίου υψηλών NO$_x$.
+
+
+\subsubsection*{Σύγκριση των δύο καθεστώτων}
+
 \begin{center}
+\renewcommand{\arraystretch}{1.6}
 \small
-\begin{tabularx}{\linewidth}{@{}lXX@{}}
-\toprule & Χαμηλά NO$_x$ & Υψηλά NO$_x$\\\midrule
-Κύρια καταβόθρα HO$_x$ & HO$_2$ + HO$_2$ & OH + NO$_2$\\
-Περιοριστικός παράγοντας & Διαθέσιμο NO & Διαθέσιμη OH για οξείδωση CO\\
-Αύξηση NO$_x$ & Αύξηση παραγωγής O$_3$ & Μείωση παραγωγής O$_3$, εφόσον αυξάνεται το NO$_2$\\
-Εξάρτηση από $P_{\HOx}$ & Τετραγωνική ρίζα & Γραμμική\\\bottomrule
+\begin{tabularx}{\linewidth}{lXX}
+\toprule
+& Χαμηλά NO$_x$ & Υψηλά NO$_x$\\
+\midrule
+
+Κύρια καταβόθρα HO$_x$
+& Αντίδραση (3)
+& Αντίδραση (9)\\
+
+Ρυθμιστικός παράγοντας
+& Διαθέσιμο NO
+& Οξείδωση του CO από την OH\\
+
+Εξάρτηση από NO$_x$
+& $\propto[\mathrm{NO}]$
+& $\propto 1/[\mathrm{NO_2}]$\\
+
+Εξάρτηση από CO
+& Χωρίς ρητή εξάρτηση
+& $\propto[\mathrm{CO}]$\\
+
+Εξάρτηση από $P_{\mathrm{HO_x}}$
+& $\propto\sqrt{P_{\mathrm{HO_x}}}$
+& $\propto P_{\mathrm{HO_x}}$\\
+
+\bottomrule
 \end{tabularx}
 \end{center}
-\begin{exam}
-Γιατί η αύξηση των NO$_x$ δεν οδηγεί πάντοτε σε αύξηση της παραγωγής όζοντος;
 
-Σε χαμηλά NO$_x$, το NO επιτρέπει την ανακύκλωση HO$_2$ προς OH. Σε υψηλά NO$_x$, το NO$_2$ ανταγωνίζεται το CO για την OH και προκαλεί τερματισμό της αλυσίδας μέσω HNO$_3$. Άρα υπάρχουν δύο διαφορετικά χημικά καθεστώτα.
-\end{exam}
 
-\subsubsection{Αποδοτικότητα παραγωγής όζοντος (OPE)}
-\slide{36}
-Η αποδοτικότητα παραγωγής όζοντος (Ozone Production Efficiency) εκφράζει τον αριθμό μορίων νέου O$_3$ που παράγονται ανά μόριο NO$_x$ που χάνεται από τον κύκλο. Για την αντίδραση τερματισμού μέσω HNO$_3$:
-\[
-\boxed{\mathrm{OPE}=\frac{P_{\Othree}}{L_{\NOx}}=
-\frac{k_{\HOtwo+\NO}[\HOtwo][\NO]}{k_{\OH+\NOtwo}[\OH][\NOtwo]}}.
-\]
-Η OPE είναι αδιάστατος λόγος ρυθμών.
-\lecturefigure{0.76\linewidth}{slide36_OPE}{36}{Αποδοτικότητα παραγωγής όζοντος ως προς τη συγκέντρωση NO$_x$ για οξείδωση CO}
-\paragraph{Ερμηνεία της γραφικής.} Ο οριζόντιος άξονας είναι ο λόγος ανάμιξης NO$_x$ (ppt), σε λογαριθμική κλίμακα. Ο κατακόρυφος άξονας είναι η OPE. Το παράδειγμα αφορά $T=298\,\mathrm K$, $P_{\HOx}=1\,\mathrm{ppt\,s^{-1}}$, $[\NO]/[\NOtwo]=0.1$ και CO 200 ppb.
+
+
+
+
+
+
+
+
+
+\vspace{1em}
+\subsubsection{Αποδοτικότητα παραγωγής όζοντος
+-- OPE}
+
+\noindent
+Η αποδοτικότητα παραγωγής όζοντος
+(Ozone Production Efficiency)
+εκφράζει τον αριθμό των νέων μορίων
+όζοντος που παράγονται ανά μόριο
+$\mathrm{NO_x}$ που απομακρύνεται
+από τον φωτοχημικό κύκλο. Στον συγκεκριμένο μηχανισμό:
+
+\vspace{1em}
+
 \begin{itemize}
-\item Στα χαμηλά NO$_x$ η OPE είναι υψηλή (περίπου 7--8 στο αριστερό μέρος). Το NO$_x$ μπορεί να ανακυκλωθεί πολλές φορές πριν χαθεί μέσω HNO$_3$.
-\item Με την αύξηση NO$_x$ η καμπύλη μειώνεται, αφού η καταβόθρα HNO$_3$ γίνεται σημαντικότερη.
-\item Σε πολύ υψηλές τιμές, περίπου 100 ppb ($10^5$ ppt), η OPE πλησιάζει το μηδέν στο παράδειγμα.
+
+    \item Η αντίδραση $(2)$ καθορίζει
+    την παραγωγή νέου όζοντος:
+
+    \[
+    \mathrm{HO_2}+\mathrm{NO}
+    \longrightarrow
+    \mathrm{NO_2}+\mathrm{OH}
+    \qquad (2)
+    \]
+
+    \[
+    P_{\mathrm{O_3}}
+    \simeq
+    k_{\mathrm{HO_2+NO}}
+    [\mathrm{HO_2}][\mathrm{NO}]
+    \]
+
+    \item Η αντίδραση $(9)$ καθορίζει
+    την απομάκρυνση των $\mathrm{NO_x}$:
+
+    \[
+    \mathrm{OH}+\mathrm{NO_2}+M
+    \longrightarrow
+    \mathrm{HNO_3}+M
+    \qquad (9)
+    \]
+
+    \[
+    L_{\mathrm{NO_x}}
+    =
+    k_{\mathrm{OH+NO_2}}
+    [\mathrm{OH}][\mathrm{NO_2}]
+    \]
+
 \end{itemize}
-\begin{keypoint}
-Μεγάλη OPE δεν σημαίνει αναγκαστικά μεγάλη απόλυτη παραγωγή όζοντος. Σε πολύ χαμηλά NO$_x$ μπορεί να παράγονται λίγα μόρια όζοντος ανά μονάδα χρόνου, παρότι κάθε μόριο NO$_x$ είναι αποδοτικό.
-\end{keypoint}
+
+\noindent
+Επομένως:
+
+\[
+\mathrm{OPE}
+=
+\frac{P_{\mathrm{O_3}}}{L_{\mathrm{NO_x}}}
+\simeq
+\frac{
+k_{\mathrm{HO_2+NO}}
+[\mathrm{HO_2}][\mathrm{NO}]
+}{
+k_{\mathrm{OH+NO_2}}
+[\mathrm{OH}][\mathrm{NO_2}]
+}
+\]
+
+
+
+\newpage
+\lecturefigure{0.76\linewidth}{slide36_OPE}{36}
+{Μεταβολή της αποδοτικότητας παραγωγής
+όζοντος (OPE) συναρτήσει της συγκέντρωσης
+των $\mathrm{NO_x}$.}
+
+
+\vspace{1em}
+\noindent
+\textbf{\small Ερμηνεία της γραφικής παράστασης}
+
+\begin{itemize}
+
+    \item \textbf{Χαμηλές συγκεντρώσεις NO$_x$:}
+
+    Η αντίδραση $(9)$ δεν είναι σημαντική.
+    Επομένως, κάθε μόριο $\mathrm{NO_x}$
+    μπορεί να συμμετάσχει σε περισσότερους
+    κύκλους παραγωγής όζοντος πριν
+    απομακρυνθεί μέσω του 
+    $\mathrm{HNO_3}$.
+
+    Η OPE είναι υψηλή.
+
+    \item \textbf{Υψηλές συγκεντρώσεις NO$_x$:}
+
+    Η αύξηση της συγκέντρωσης του
+    $\mathrm{NO_2}$ ευνοεί την αντίδραση
+    $(9)$, με αποτέλεσμα τα
+    $\mathrm{NO_x}$ να απομακρύνονται
+    ταχύτερα από τον φωτοχημικό κύκλο.
+
+\end{itemize}
+
+\vspace{1em}
+\noindent
+Η υψηλή OPE δεν συνεπάγεται απαραίτητα
+υψηλό ρυθμό παραγωγής όζοντος, καθώς
+εκφράζει την αποδοτικότητα της παραγωγής
+ανά μόριο $\mathrm{NO_x}$ που απομακρύνεται
+και όχι τη συνολική ποσότητα παραγόμενου
+όζοντος.
 
 
 
@@ -1950,19 +2175,7 @@ k_{\CO+\OH}[\CO][\OH]\simeq k_{\HOtwo+\NO}[\HOtwo][\NO].
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+\newpage
 
 \subsection{Οξείδωση μεθανίου και NMVOC}
 \subsubsection{Κύκλος CH\texorpdfstring{$_4$}{4}--NO--NO\texorpdfstring{$_2$}{2}--O\texorpdfstring{$_3$}{3}}
@@ -2134,3 +2347,9 @@ VOC/NO$_x$ & Υψηλός & Χαμηλός\\
 \item Seinfeld, J. H. και Pandis, S. N. (2006). \textit{Atmospheric Chemistry and Physics: From Air Pollution to Climate Change}, 2η έκδοση.
 \item Finlayson-Pitts, B. J. και Pitts, J. N., Jr. (2000). \textit{Chemistry of the Upper and Lower Atmosphere: Theory, Experiments, and Applications}.
 \end{itemize}
+
+
+
+
+
+\end{document}
