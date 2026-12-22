@@ -1067,9 +1067,247 @@ $\mathrm{SO_2}$ απευθείας στη στρατόσφαιρα,
 
 
 
+\newpage
+\section{Αλληλεπιδράσεις αερίων--σωματιδίων}
+
+\noindent
+Ο τρόπος με τον οποίο αλληλεπιδρούν
+τα μόρια του αέρα με ένα αιωρούμενο
+σωματίδιο εξαρτάται από το σχετικό
+μέγεθος του σωματιδίου ως προς τη μέση
+ελεύθερη διαδρομή των αερίων μορίων.
+
+\subsubsection*{Μέση ελεύθερη διαδρομή}
+
+\noindent
+Ως μέση ελεύθερη διαδρομή ($\lambda$)
+ορίζεται η μέση απόσταση που διανύει
+ένα αέριο μόριο μεταξύ δύο διαδοχικών
+κρούσεων με άλλα μόρια. Για τον αέρα, κοντά στην επιφάνεια
+της Γης, ισχύει προσεγγιστικά:
+
+\[
+\lambda_{\mathrm{air}}
+\approx 65\,\mathrm{nm}
+=0.065\,\mu\mathrm{m}
+\]
 
 
 
+
+\subsubsection*{Αριθμός Knudsen}
+
+\noindent
+Ο αριθμός Knudsen ($Kn$) είναι ένας
+αδιάστατος αριθμός που εκφράζει τον λόγο
+της μέσης ελεύθερης διαδρομής $\lambda$
+των αερίων μορίων προς την ακτίνα
+$R_p$ του σωματιδίου.
+
+\[
+Kn=\frac{\lambda}{R_p}
+=\frac{2\lambda}{D_p}
+\]
+
+
+\noindent
+Ο αριθμός Knudsen καθορίζει την κατάλληλη
+φυσική προσέγγιση για την περιγραφή της
+μεταφοράς μάζας από την αέρια φάση προς
+την επιφάνεια του σωματιδίου: τη θεωρία
+διάχυσης, την κινητική θεωρία των αερίων
+ή έναν συνδυασμό των δύο.
+
+\vspace{1em}
+\paragraph{1. Καθεστώς συνεχούς μέσου
+(Continuum regime)}
+
+\[
+\lambda\ll D_p
+\qquad\Longrightarrow\qquad
+Kn\ll 1,\qquad
+D_p>0.2\,\mu\mathrm{m}
+\quad \text{(ενδεικτικά)}
+\]
+
+\noindent
+Η μεταφορά των αερίων μορίων προς την
+επιφάνεια του σωματιδίου περιγράφεται
+μέσω της μοριακής διάχυσης.
+
+\vspace{1em}
+\paragraph{2. Καθεστώς ελεύθερων μορίων
+(Free molecular regime)}
+
+\[
+\lambda\gg D_p
+\qquad\Longrightarrow\qquad
+Kn\gg 1 \qquad D_p<0.01\,\mu\mathrm{m}
+\quad \text{(ενδεικτικά)}
+\]
+
+
+\noindent
+Η μεταφορά των αερίων μορίων προς την
+επιφάνεια του σωματιδίου περιγράφεται
+μέσω της κινιτικής θεωρίας.
+
+\vspace{1em}
+\paragraph{3. Μεταβατικό καθεστώς
+(Transition regime)}
+
+\[
+\lambda\sim D_p
+\qquad\Longrightarrow\qquad
+Kn\sim 1 \qquad 0.01\,\mu\mathrm{m}<D_p<0.2\,\mu\mathrm{m}
+\quad \text{(ενδεικτικά)}
+\]
+
+
+
+Ούτε η προσέγγιση του συνεχούς μέσου
+ούτε η προσέγγιση της κινιτικής θεωρίας 
+επαρκεί από μόνη της .
+
+
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    >=Stealth,
+    font=\scriptsize,
+    molecule/.style={
+        circle,
+        fill=gray!75,
+        inner sep=1.1pt
+    },
+    particle/.style={
+        fill=blue!15,
+        draw=blue!70!black,
+        thick
+    },
+    trajectory/.style={
+        ->,
+        orange!90!black,
+        thick
+    }
+]
+
+% ===============================================
+% Συνεχές μέσο
+% ===============================================
+\begin{scope}
+
+    \fill[blue!5] (0,0) rectangle (4,4);
+
+    \node[font=\small\bfseries] at (2,4.35)
+        {Συνεχές μέσο};
+
+    \draw[particle] (2,2) circle (1.25);
+
+    \foreach \i in {1,...,90}{
+        \pgfmathsetmacro{\xx}{0.2+mod(37*\i,36)/10}
+        \pgfmathsetmacro{\yy}{0.2+mod(23*\i,36)/10}
+        \pgfmathsetmacro{\rr}{
+            sqrt((\xx-2)^2+(\yy-2)^2)
+        }
+        \ifdim\rr pt>1.4pt
+            \node[molecule] at (\xx,\yy) {};
+        \fi
+    }
+
+    \node[align=center] at (2,2)
+        {Αιωρούμενο\\σωματίδιο};
+
+    \draw[trajectory]
+        (0.2,3.3)--(0.5,3.1)
+        --(0.3,2.8)--(0.6,2.6);
+
+    % Ακτίνα σωματιδίου
+    \draw[->] (2,2.45)--(3.16,2.45);
+
+    \node[above] at (2.7,2.45) {$R_p$};
+
+    \draw[gray!60] (0,0) rectangle (4,4);
+
+    \node at (2,-0.4) {$\lambda\ll D_p$};
+    \node at (2,-0.8) {$Kn\ll 1$};
+
+\end{scope}
+
+% ===============================================
+% Ελεύθερα μόρια
+% ===============================================
+\begin{scope}[shift={(4.4,0)}]
+
+    \fill[blue!5] (0,0) rectangle (4,4);
+
+    \node[font=\small\bfseries] at (2,4.35)
+        {Ελεύθερα μόρια};
+
+    \draw[particle] (2,2) circle (0.15);
+
+    \foreach \x/\y in {
+        0.4/0.6,0.7/3.3,1.4/0.5,
+        3.3/0.8,3.5/3.4,2.8/3.7,
+        2.4/0.4
+    }{
+        \node[molecule] at (\x,\y) {};
+    }
+
+    \draw[trajectory] (0.7,3.3)--(1.89,2.11);
+    \draw[trajectory] (3.3,0.8)--(2.11,1.90);
+    \draw[trajectory] (3.5,3.4)--(2.11,2.11);
+
+    \draw[gray!60] (0,0) rectangle (4,4);
+
+    \node at (2,-0.4) {$\lambda\gg D_p$};
+    \node at (2,-0.8) {$Kn\gg 1$};
+
+\end{scope}
+
+% ===============================================
+% Μεταβατικό καθεστώς
+% ===============================================
+\begin{scope}[shift={(8.8,0)}]
+
+    \fill[blue!5] (0,0) rectangle (4,4);
+
+    \node[font=\small\bfseries] at (2,4.35)
+        {Μεταβατικό};
+
+    \draw[particle] (2,2) circle (0.5);
+
+    \foreach \x/\y in {
+        0.4/0.6,0.7/3.3,1.4/0.5,
+        3.3/0.8,3.5/3.4,2.8/3.7,
+        2.4/0.4,0.7/2.3,1.2/3.2,
+        2.9/2.7,3.3/1.8,0.9/1.2
+    }{
+        \node[molecule] at (\x,\y) {};
+    }
+
+    \draw[trajectory]
+        (0.7,3.3)--(1.2,3.2)--(1.65,2.36);
+
+    \draw[trajectory]
+        (3.5,3.4)--(2.9,2.7)--(2.38,2.32);
+
+    \draw[trajectory]
+        (3.3,0.8)--(2.35,1.65);
+
+    \draw[gray!60] (0,0) rectangle (4,4);
+
+    \node at (2,-0.4) {$\lambda\sim D_p$};
+    \node at (2,-0.8) {$Kn\sim 1$};
+
+\end{scope}
+
+\end{tikzpicture}
+
+
+\end{figure}
 
 
 \end{document}
+
