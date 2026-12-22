@@ -598,8 +598,9 @@ Brewer--Dobson και σχηματισμός θειικών
 \mathrm{SO_2}
 \xrightarrow{\text{Οξείδωση μέσω } \mathrm{OH}}
 \mathrm{H_2SO_4}
-\xrightarrow{\text{Πρόσληψη νερού}}
-\underbrace{\mathrm{H_2SO_4/H_2O}}_{\text{Υγρά σταγονίδια}}
+\xrightarrow[\text{Πρόσληψη νερού}]
+{\text{Πυρηνοποίηση / Συμπύκνωση}}
+\underbrace{\mathrm{H_2SO_4/H_2O}}_{\text{Θειικά αερολύματα}}
 \]
 
 \vspace{1em}
@@ -861,6 +862,9 @@ $\mathrm{SO_2}$ απευθείας στη στρατόσφαιρα,
 οι υδρατμοί συμπυκνώνονται πάνω στα
 σωματίδια, με αποτέλεσμα τον σχηματισμό
 νεφοσταγονιδίων.
+
+
+
 
 
 \begin{itemize}
